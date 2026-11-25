@@ -5,6 +5,8 @@ title: Sakura Haruno Original Manga Style Live Wallpaper
 description: No.20261027 火影忍者 小櫻 原著漫画风格 動態壁紙
 keyword: Sakura Haruno,Sakura,火影忍者,小樱,火影忍者,小櫻,春野サクラ,はるのさくら,하루노 사쿠라,サクラ,सकुहरा हरुनो,सकुहरा
 tags : [Naruto, Anime, Manga]
+download_baidu: https://pan.baidu.com/s/17bSwREtVf2vl14AWLq4dAA?pwd=u6ju
+download_quark: https://pan.quark.cn/s/1efd1d012513
 ---
 
 # No.20261027 Sakura Haruno Original Manga Style Live Wallpaper

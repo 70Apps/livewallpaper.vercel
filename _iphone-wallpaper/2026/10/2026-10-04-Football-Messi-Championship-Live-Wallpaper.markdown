@@ -5,6 +5,8 @@ title: Football Messi Championship Live Wallpaper
 description: No.20261004 足球 梅西夺冠 動態壁紙
 keyword: Football,Lionel Messi,足球,梅西,足球,美斯,サッカー,メッシ,축구,메시
 tags : [Messi]
+download_baidu: https://pan.baidu.com/s/16cPvwLlfx3MTuzIFto4TZQ?pwd=wdp7
+download_quark: https://pan.quark.cn/s/b9d518ea6a94
 ---
 
 # No.20261004 Football Messi Championship Live Wallpaper

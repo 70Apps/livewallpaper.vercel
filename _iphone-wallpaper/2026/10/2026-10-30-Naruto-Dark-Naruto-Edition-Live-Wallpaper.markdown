@@ -5,6 +5,8 @@ title: Naruto Dark Naruto Edition Live Wallpaper
 description: No.20261030 火影忍者 黑鸣人 暗黑风格 動態壁紙
 keyword: Naruto,Dark Naruto,Naruto Uzumaki,火影忍者,黑鸣人,うずまきナルト,暗黒ナルト,나루토,다크 나루토,नारूटो,डार्क नारूटो
 tags : [Naruto, Anime, Dark Fantasy]
+download_baidu: https://pan.baidu.com/s/16BSXwfE5gQu1_benf9cGuQ?pwd=2ygs
+download_quark: https://pan.quark.cn/s/65313e192eaa
 ---
 
 # No.20261030 Naruto Dark Naruto Edition Live Wallpaper

@@ -5,6 +5,8 @@ title: One Piece Luffy Sets Sail Live Wallpaper
 description: No.20261013 海賊王 出發吧路飛 動態壁紙
 keyword: One Piece,Monkey D. Luffy,海贼王,路飞,海賊王,魯夫,ワンピース,モンキー・D・ルフィ,원피스,몽키 D. 루피
 tags : [One Piece,Luffy]
+download_baidu: https://pan.baidu.com/s/113Piw-02UIIGHN0_uGPtqA?pwd=fmd4
+download_quark: https://pan.quark.cn/s/b6cc5d502d9b
 ---
 
 # No.20261013 One Piece Luffy Sets Sail Live Wallpaper

@@ -5,6 +5,8 @@ title: Saint Seiya Cygnus Hyoga Burst Live Wallpaper
 description: No.20261020 聖鬥士 爆發吧冰河 動態壁紙
 keyword: Saint Seiya,Cygnus Hyoga,圣斗士,冰河,聖鬥士,冰河,聖闘士星矢,キグナス氷河,세인트 세이야,시그너스 효가
 tags : [Saint Seiya]
+download_baidu: https://pan.baidu.com/s/1mPfM0VXRUA2bq2m1013Cqg?pwd=hvyr
+download_quark: https://pan.quark.cn/s/7d007f4cd628
 ---
 
 # No.20261020 Saint Seiya Cygnus Hyoga Burst Live Wallpaper

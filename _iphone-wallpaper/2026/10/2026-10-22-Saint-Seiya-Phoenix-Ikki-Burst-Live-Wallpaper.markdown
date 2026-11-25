@@ -5,6 +5,8 @@ title: Saint Seiya Phoenix Ikki Burst Live Wallpaper
 description: No.20261022 聖鬥士 爆發吧一輝 動態壁紙
 keyword: Saint Seiya,Phoenix Ikki,圣斗士,一辉,聖鬥士,一輝,聖闘士星矢,フェニックス一輝,세인트 세이야,피닉스 잇키
 tags : [Saint Seiya]
+download_baidu: https://pan.baidu.com/s/1hq7Fr7tIT-F88gMc1gmkYQ?pwd=sxiy
+download_quark: https://pan.quark.cn/s/bcc884a2a26e
 ---
 
 # No.20261022 Saint Seiya Phoenix Ikki Burst Live Wallpaper

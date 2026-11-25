@@ -5,6 +5,8 @@ title: A Record of a Mortal's Journey to Immortality Zi Ling Gazing Afar Live Wa
 description: No.20261012 凡人修仙传 紫灵凭栏远眺 動態壁紙
 keyword: A Record of a Mortal's Journey to Immortality,Zi Ling,凡人修仙传,紫灵,凡人修仙傳,紫靈,凡人修仙伝,シーリン,범인수선전,자령
 tags : [A Record of a Mortal's Journey to Immortality, Zi Ling]
+download_baidu: https://pan.baidu.com/s/1fjw680CTjdComXS4VxAg7g?pwd=idxu
+download_quark: https://pan.quark.cn/s/5100154e6b30
 ---
 
 # No.20261012 A Record of a Mortal's Journey to Immortality Zi Ling Gazing Afar Live Wallpaper

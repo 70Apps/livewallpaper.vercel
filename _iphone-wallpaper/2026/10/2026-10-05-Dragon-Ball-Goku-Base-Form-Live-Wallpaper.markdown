@@ -5,6 +5,8 @@ title: Dragon Ball Goku Base Form Live Wallpaper
 description: No.20261005 七龍珠 悟空基礎常態 動態壁紙
 keyword: Dragon Ball,Goku,七龙珠,孙悟空,七龍珠,孫悟空,ドラゴンボール,孫悟空,드래곤볼,손오공
 tags : [Dragon Ball, Goku, Saiyan]
+download_baidu: https://pan.baidu.com/s/16IuMeiArwHL1k2_WzMftTQ?pwd=uv3m
+download_quark: https://pan.quark.cn/s/be3e22ddf5fb
 ---
 
 # No.20261005 Dragon Ball Goku Base Form Live Wallpaper

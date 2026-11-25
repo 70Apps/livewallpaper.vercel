@@ -5,6 +5,8 @@ title: Saint Seiya Pegasus Seiya Live Wallpaper
 description: No.20261014 聖鬥士 天馬座星矢 動態壁紙
 keyword: Saint Seiya,Pegasus Seiya,圣斗士,星矢,聖鬥士,星矢,聖闘士星矢,ペガサス星矢,세인트 세이야,페가수스 세이야
 tags : [Saint Seiya]
+download_baidu: https://pan.baidu.com/s/1RyDVTGfffTR_T6AA3ZnBJw?pwd=esqg
+download_quark: https://pan.quark.cn/s/f1db481b2901
 ---
 
 # No.20261014 Saint Seiya Pegasus Seiya Live Wallpaper

@@ -5,6 +5,8 @@ title: Saint Seiya Gold Pegasus Seiya Live Wallpaper
 description: No.20261016 聖鬥士 黃金天馬聖衣星矢 動態壁紙
 keyword: Saint Seiya,Pegasus Seiya,圣斗士,星矢,聖鬥士,星矢,聖闘士星矢,ペガサス星矢,세인트 세이야,페가수스 세이야
 tags : [Saint Seiya]
+download_baidu: https://pan.baidu.com/s/1X6QWPp6ii2Oifnte-a258w?pwd=j7da
+download_quark: https://pan.quark.cn/s/21fca0111b21
 ---
 
 # No.20261016 Saint Seiya Gold Pegasus Seiya Live Wallpaper

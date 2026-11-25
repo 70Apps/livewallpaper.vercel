@@ -5,6 +5,8 @@ title: Naruto Dark Sasuke Edition Live Wallpaper
 description: No.20261031 火影忍者 黑佐助 暗黑风格 動態壁紙
 keyword: Naruto,Dark Sasuke,Sasuke Uchiha,火影忍者,黑佐助,うちはサスケ,暗黒サスケ,나루토,다크 사스케,नारूटो,डार्क सास्के
 tags : [Naruto, Anime, Dark Fantasy]
+download_baidu: https://pan.baidu.com/s/1KmZz6YI-ENHrlFAWSKIiEg?pwd=q78n
+download_quark: https://pan.quark.cn/s/7db17fff5a4e
 ---
 
 # No.20261031 Naruto Dark Sasuke Edition Live Wallpaper

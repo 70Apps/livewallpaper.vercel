@@ -5,6 +5,8 @@ title: Saint Seiya Andromeda Shun Live Wallpaper
 description: No.20261001 聖鬥士星矢 瞬 動態壁紙
 keyword: Saint Seiya,Andromeda Shun,圣斗士星矢,瞬,聖鬥士星矢,瞬,聖闘士星矢,瞬,세인트세이야,슌
 tags : [Saint Seiya, Shun, Andromeda]
+download_baidu: https://pan.baidu.com/s/1eQsPRML-Vt5v_194UUBqvQ?pwd=7sde
+download_quark: https://pan.quark.cn/s/27630effe931
 ---
 
 # No.20261001 Saint Seiya Andromeda Shun Live Wallpaper

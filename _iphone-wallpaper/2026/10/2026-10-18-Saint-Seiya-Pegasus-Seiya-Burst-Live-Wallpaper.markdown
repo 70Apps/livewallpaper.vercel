@@ -5,6 +5,8 @@ title: Saint Seiya Pegasus Seiya Burst Live Wallpaper
 description: No.20261018 聖鬥士 爆發吧星矢 動態壁紙
 keyword: Saint Seiya,Pegasus Seiya,圣斗士,星矢,聖鬥士,星矢,聖闘士星矢,ペガサス星矢,세인트 세이야,페가수스 세이야
 tags : [Saint Seiya]
+download_baidu: https://pan.baidu.com/s/1N4c71rafN-8Q0qsyLSFQQw?pwd=gz2h
+download_quark: https://pan.quark.cn/s/eb4e552da629
 ---
 
 # No.20261018 Saint Seiya Pegasus Seiya Burst Live Wallpaper

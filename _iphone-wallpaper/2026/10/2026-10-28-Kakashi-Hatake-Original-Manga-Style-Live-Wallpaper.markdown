@@ -5,6 +5,8 @@ title: Kakashi Hatake Original Manga Style Live Wallpaper
 description: No.20261028 火影忍者 卡卡西 原著漫画风格 動態壁紙
 keyword: Kakashi Hatake,Kakashi,火影忍者,卡卡西,火影忍者,旗木カカシ,はたけカカシ,카카시 하타케,カカシ,ककाशी हाताके,ककाशी
 tags : [Naruto, Anime, Manga]
+download_baidu: https://pan.baidu.com/s/1D93_3zEsH_uWXVg64ujuzg?pwd=5cre
+download_quark: https://pan.quark.cn/s/42b7cb6d5fcb
 ---
 
 # No.20261028 Kakashi Hatake Original Manga Style Live Wallpaper

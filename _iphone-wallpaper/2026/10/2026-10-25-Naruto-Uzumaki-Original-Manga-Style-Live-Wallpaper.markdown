@@ -5,6 +5,8 @@ title: Naruto Uzumaki Original Manga Style Live Wallpaper
 description: No.20261025 火影忍者 鳴人 原著漫画风格 動態壁紙
 keyword: Naruto Uzumaki,Naruto,火影忍者,鸣人,火影忍者,鳴人,ナルト,うずまきナルト,나루토 우즈마키,ナルト,नारुतो उज़ुमाकी,नारुतो
 tags : [Naruto, Anime, Manga]
+download_baidu: https://pan.baidu.com/s/1Z6j2UMI3zDz0LQ4wmSdK4w?pwd=n9nt
+download_quark: https://pan.quark.cn/s/99bf02af329b
 ---
 
 # No.20261025 Naruto Uzumaki Original Manga Style Live Wallpaper

@@ -5,6 +5,8 @@ title: Saint Seiya V2 Pegasus Seiya Live Wallpaper
 description: No.20261015 聖鬥士 二代天馬聖衣星矢 動態壁紙
 keyword: Saint Seiya,Pegasus Seiya,圣斗士,星矢,聖鬥士,星矢,聖闘士星矢,ペガサス星矢,세인트 세이야,페가수스 세이야
 tags : [Saint Seiya]
+download_baidu: https://pan.baidu.com/s/192joiKSFaS9jWy5UHLeafA?pwd=4qdi
+download_quark: https://pan.quark.cn/s/e59567ba8c47
 ---
 
 # No.20261015 Saint Seiya V2 Pegasus Seiya Live Wallpaper
