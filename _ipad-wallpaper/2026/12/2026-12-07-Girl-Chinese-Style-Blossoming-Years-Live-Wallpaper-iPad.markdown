@@ -5,8 +5,8 @@ title: Chinese Girl Blossoming Years Live Wallpaper
 description: No.20261207 古风女孩 豆蔻年华 動態壁紙
 keyword: Chinese Girl,Chinese-style,古代女孩,古风女孩,Chinese Girl,Girl,豆蔻年华,豆蔻年华,동방소녀,동방소녀
 tags : [Chinese Girl,Chinese-style]
-download_baidu: https://pan.baidu.com/s/1DoHwTZSVghtowagvJDZoNQ?pwd=live
-download_quark: https://pan.quark.cn/s/2821a87de7c7
+download_baidu: https://pan.baidu.com/s/1NzcyLwfECA-RP0obXp5tOw?pwd=39sw
+download_quark: https://pan.quark.cn/s/f8a6d693541b
 ---
 
 # No.20261207 Chinese Girl Blossoming Years Live Wallpaper

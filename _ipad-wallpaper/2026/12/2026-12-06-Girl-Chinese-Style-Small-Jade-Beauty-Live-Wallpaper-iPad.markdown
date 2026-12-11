@@ -5,8 +5,8 @@ title: Chinese Girl Small Jade Beauty Live Wallpaper
 description: No.20261206 古风女孩 小家碧玉 動態壁紙
 keyword: Chinese Girl,Chinese-style,古代女孩,古风女孩,Chinese Girl,Girl,小家碧玉,小家碧玉,동방소녀,동방소녀
 tags : [Chinese Girl,Chinese-style]
-download_baidu: https://pan.baidu.com/s/11dr9Zbf_w3c_C6MaOI9frg?pwd=live
-download_quark: https://pan.quark.cn/s/963bdb155935
+download_baidu: https://pan.baidu.com/s/151-9cAXPpRTEZBhiVjdZvA?pwd=7bkp
+download_quark: https://pan.quark.cn/s/65da60926501
 ---
 
 # No.20261206 Chinese Girl Small Jade Beauty Live Wallpaper
