@@ -54,3 +54,13 @@ In the warm glow of Seventh Heaven, Tifa lifts a glass of crimson wine with the 
 {% include wallpage-action-sc.md %}
 
 #最终幻想 #蒂法 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260818 파이널 판타지 티파 록하트 레드 와인 사랑스러운 라이브 배경화면
+
+일곱 번째 천국의 따뜻한 불빛 속에서 티파가 가장 부드러운 미소를 띠고 붉은 와인잔을 들어 올린다. 한때 주먹으로 적을 부수던 맹렬한 격투가가 이제는 여린 얼굴을 보여 준다. 검은 긴 머리가 어깨 위로 흘러내리고, 촛불이 루비 같은 눈동자에서 춤춘다. 그녀가 한 모금 마실 때마다 신라의 탐욕으로 영영 달라져 버린 세계에서 만난 귀한 평화의 순간이다. 이 배경화면은 미드가르에서 가장 사랑받는 바텐더의 매혹적인 이중성을 담는다. 부드러움으로 감싼 강인함, 우아함으로 눅여진 용기. 🍷✨💕
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #LiveWallpaper #LockLive #xLiveWallpaper #파이널판타지 #티파 #게임 #RPG

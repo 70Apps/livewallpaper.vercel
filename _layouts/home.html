@@ -1,6 +1,5 @@
 ---
 layout: default
-title: xLiveWallpaper
 ---
 
 {% assign _lang = page.lang | default: 'en' %}
@@ -10,7 +9,7 @@ title: xLiveWallpaper
 <div class="home">
   <!-- Hero Section -->
   <section class="hero-section">
-    <h1 class="hero-title">xLiveWallpaper</h1>
+    <h1 class="hero-title">{{ t.home.hero_title | default: 'xLiveWallpaper' }}</h1>
     <p class="hero-subtitle">{{ t.hero.subtitle }}</p>
     
     <div class="hero-buttons">
@@ -69,7 +68,7 @@ title: xLiveWallpaper
             </div>
           </div>
           <div class="wallpaper-item-info">
-            <div class="wallpaper-item-title">{{ post.title }}</div>
+            <div class="wallpaper-item-title">{{ post.localized_titles[_lang] | default: post.title }}</div>
             <div class="wallpaper-item-meta">
               <span class="wallpaper-item-category">{{ post.category | default: "Live" }}</span>
               {% if post.download_baidu %}
@@ -103,7 +102,7 @@ title: xLiveWallpaper
             </div>
           </div>
           <div class="wallpaper-item-info">
-            <div class="wallpaper-item-title">{{ post.title }}</div>
+            <div class="wallpaper-item-title">{{ post.localized_titles[_lang] | default: post.title }}</div>
             <div class="wallpaper-item-meta">
               <span class="wallpaper-item-category">{{ post.category | default: "Live" }}</span>
               {% if post.download_baidu %}

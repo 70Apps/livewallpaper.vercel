@@ -54,3 +54,13 @@ The moment the blindfold slips, the world holds its breath. Satoru Gojo's pierci
 {% include wallpage-action-sc.md %}
 
 #咒术回战 #五条悟 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260809 주술회전 고죠 사토루 안대를 벗은 순간 라이브 배경화면
+
+안대가 흘러내리는 그 순간, 세계가 숨을 멈춘다. 고죠 사토루의 꿰뚫는 푸른 육안이 화면을 꿰뚫고, 숨이 막힐 듯한 절대적인 힘의 기운을 뿜어낸다. 공기 중에 주력이 가득 차오르고, 영역전개 무량공처가 다가온다 — 이것은 단순한 배경화면이 아니라, 주술계 최강의 술사가 지닌 극치를 단 한 순간에 영원히 새겨낸 모습이다. 🔥👁️
+
+{% include wallpage-action-ko.md %}
+
+#주술회전 #고죠사토루 #애니라이브배경화면 #잠금화면라이브 #xLiveWallpaper

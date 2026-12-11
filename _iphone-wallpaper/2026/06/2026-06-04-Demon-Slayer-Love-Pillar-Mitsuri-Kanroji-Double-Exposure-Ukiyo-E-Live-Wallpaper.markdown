@@ -50,3 +50,11 @@ Step into the enchanting world of Demon Slayer's Love Pillar - Mitsuri Kanroji -
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #LovePillar #MitsuriKanroji #DoubleExposure #UkiyoEStyle #MoviePoster #LiveWallpaper #xLiveWallpaper
+
+# No.20260604 귀멸의 칼날 사랑 기둥 칸로지 미츠리 이중 노출 우키요에
+
+💕🌸 가장 사랑이 넘치는 사랑 기둥, 칸로지 미츠리의 꿈같은 세계로 들어와 보세요. 숨이 멎을 듯한 이중 노출 라이브 배경화면 걸작 속에서 그녀의 눈부신 존재감이 일본 전통 우키요에 예술과 현대 영화 미학의 몽환적인 융합에서 피어납니다. 흩날리는 분홍빛과 초록빛 머리카락은 바람에 춤추는 벚꽃처럼 흔들리고, 따뜻하고 사랑이 가득한 눈빛은 흩날리는 벚꽃잎과 신비로운 달빛을 배경으로 흔들림 없는 결의를 비춥니다. 목판화 기법과 현대적인 영화 포스터 디자인의 절묘한 결합이 사랑과 강인함이 매끄럽게 얽히는 환상적인 분위기를 만들어 냅니다. 이 애니메이션의 날것의 감정과 격렬한 충성을 느껴 보세요. 모든 프레임이 연민의 힘과 개성의 아름다움, 그리고 마음과 칼날 사이의 영원한 유대를 찬양합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #귀멸의칼날 #사랑기둥 #칸로지미츠리 #이중노출 #우키요에스타일 #영화포스터 #LiveWallpaper #애니메이션 #LockLive

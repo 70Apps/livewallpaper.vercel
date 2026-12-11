@@ -50,3 +50,13 @@ As twilight paints the sky with dramatic hues, witness the stunning red-and-blac
 #ToyotaSupra #CanyonRacing #TwilightScene #MountainCurves #RedBlackSupra #SportsCar #NightRacing #xLiveWallpaper
 
 ---
+
+# No.20260530 레드 블랙 토요타 수프라 캐니언 트와일라이트 레이싱
+
+{% include wallpage-action-ko.md %}
+
+## 🏎️🌅 캐니언 레이싱의 아드레날린을 느껴보세요!
+
+황혼이 하늘을 극적인 색으로 물들일 때, 눈부신 빨강과 검정의 토요타 수프라가 구불구불한 캐니언 커브를 엄청난 속도로 가로지르는 모습을 지켜보세요. 일본 레이싱의 전통에서 태어난 이 전설적인 스포츠카는 물리 법칙을 거스르는 듯 아스팔트에 바짝 붙어 달리고, 공기역학적인 차체가 칼날처럼 산길을 미끄러져 지나갑니다. 스러져 가는 빛 속에서 수프라의 공격적인 스타일과 강렬한 존재감이 황홀한 장관을 만들어 냅니다 - 듀얼 배기관이 포효하고, 서스펜션은 험난한 산악 지형에 완벽하게 맞춰져 있습니다. 이 엔지니어링의 걸작이 모든 굽이를 정복하는 순간, 산악 레이싱 문화의 날것의 힘과 우아함을 경험해 보세요!
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #토요타수프라 #캐니언레이싱 #황혼 #산길커브 #레드블랙수프라 #스포츠카 #야간레이싱 #JDM #LiveWallpaper #캐니언드리프트 #LockLive

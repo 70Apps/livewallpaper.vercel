@@ -50,3 +50,11 @@ Enter the tempestuous world of Demon Slayer's fierce Wind Pillar - Sanemi Shinaz
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #WindPillar #Sanemi #Cinematic #DoubleExposure #UkiyoEStyle #MoviePoster #LiveWallpaper #xLiveWallpaper
+
+# No.20260602 귀멸의 칼날 바람 기둥 시나즈가와 사네미 시네마틱 우키요에
+
+💨✨ 가장 격렬한 바람 기둥, 시나즈가와 사네미의 폭풍 같은 세계로 들어와 보세요. 짜릿한 이중 노출 라이브 배경화면 걸작 속에서 그의 거친 존재감이 초자연적인 폭풍처럼 어둠에서 터져 나옵니다. 휘날리는 벚꽃잎과 신비로운 달빛을 배경으로, 날카로운 눈빛이 걷잡을 수 없는 강렬함으로 타오릅니다. 우키요에에서 영감을 받은 영화적 연출은 일본 전통 목판화의 미학과 현대적인 시네마 감각을 능숙하게 결합해, 거센 바람과 꿈이 매끄럽게 얽히는 환상적인 분위기를 만들어 냅니다. 그의 휘날리는 옷은 공중에서 살아 있는 바람처럼 몰아치고, 불굴의 정신은 태풍의 힘으로 모든 도전을 뚫고 나아갑니다. 이 영화 포스터 스타일 애니메이션의 날것의 힘을 느껴 보세요. 모든 프레임이 흔들림 없는 결의와 격렬한 충성, 그리고 바람과 불꽃의 영원한 대결을 이야기합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #귀멸의칼날 #바람기둥 #시나즈가와사네미 #시네마틱 #이중노출 #우키요에스타일 #영화포스터 #LiveWallpaper #애니메이션 #폭풍의분노

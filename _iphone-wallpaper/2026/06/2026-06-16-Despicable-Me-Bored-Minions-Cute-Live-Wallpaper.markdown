@@ -50,3 +50,13 @@ Step into the hilariously charming world of this irresistibly cute bored minions
 {% include wallpage-action-in.md %}
 
 #Minions #DespicableMe #BoredMinions #CuteMinions #FunnyAnimation #Illumination #AnimatedMovie #xLiveWallpaper
+
+# No.20260616 슈퍼배드 심심한 미니언즈
+
+## 😴💛 아무것도 하지 않는 사랑스러운 심심한 미니언즈를 만나 보세요!
+
+보기만 해도 미소가 번지는 심심한 미니언즈 라이브 배경화면의 세계로 들어와 보세요. 귀여운 노란 생명체들이 순수한 천진난만함만으로 아무것도 하지 않는, 가장 사랑스러운 방식의 게으름을 부리는 모습을 지켜보세요. 멍하니 허공을 응시하다가 조그맣게 몸을 꼼지락거리고, 이따금 엉뚱한 하품을 터뜨리는 모습마다 미니언즈만의 심심함이 묻어나는데 그마저도 자꾸만 눈길이 갑니다. 커다란 고글에는 지루한 공기가 그대로 비치고, 작은 손들은 보이지 않는 무언가를 콕콕 찌르거나 멜빵바지를 매만지는 식으로 시간을 때우는 재주를 부립니다. 그저 서서 어리둥절한 표정을 짓고 있을 때조차 사랑스럽기 그지없습니다. 이 유쾌한 애니메이션은 누구에게나 찾아오는 나른한 순간의 매력을 담아내어, 평범한 게으름을 순수한 웃음으로 바꾸어 놓습니다. 쓸데없이 귀여운 장난의 한 프레임 한 프레임이 화면 가득 미소와 웃음을 전해 줍니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #미니언즈 #슈퍼배드 #심심한미니언즈 #귀여운미니언즈 #코믹애니메이션 #일루미네이션 #애니메이션영화 #LockLive #xLiveWallpaper

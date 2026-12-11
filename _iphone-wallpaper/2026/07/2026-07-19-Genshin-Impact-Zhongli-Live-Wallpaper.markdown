@@ -59,3 +59,13 @@ tags: [Genshin Impact, Zhongli, Geo Archon]
 
 
 #原神 #岩王帝君 #涂鸦 #岩神 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260719 원신 종리 (그래피티 배경 벽 앞의 쿨한 종리)
+
+🪨 종리가 활기 넘치는 그래피티 벽 앞에서 위엄 있게 서 있습니다. 그의 바위 원소 신의 눈이 고대의 힘을 뿜어내죠. 다채로운 스트리트 아트는 우아한 갈색 코트와 대비를 이루며 전통적인 위엄과 현대 도시의 스타일이 어우러진 놀라운 비주얼을 완성합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #원신 #종리 #그래피티 #바위신 #LiveWallpaper #LockLive #xLiveWallpaper

@@ -50,3 +50,11 @@ Step into the tranquil world of Demon Slayer's Water Pillar - Giyu Tomioka - in 
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #WaterPillar #GiyuTomioka #DoubleExposure #UkiyoEStyle #MoviePoster #LiveWallpaper #xLiveWallpaper
+
+# No.20260608 귀멸의 칼날 물 기둥 토미오카 기유 이중 노출 우키요에
+
+💧⚔️ 가장 침착한 물 기둥, 토미오카 기유의 고요한 세계로 들어와 보세요. 매혹적인 이중 노출 라이브 배경화면 걸작 속에서 그의 평온한 존재감이 일본 전통 우키요에 예술과 현대 영화의 깊이가 조화를 이룬 융합에서 모습을 드러냅니다. 반쪽 무늬 하오리는 잔물결처럼 흐르고, 무뚝뚝한 표정 뒤에는 깊은 결의가 숨겨져 있으며, 배경에는 쏟아지는 파도와 신비로운 달빛이 펼쳐집니다. 목판화 기법과 현대 영화 포스터 디자인의 능숙한 결합이 고요함과 힘이 매끄럽게 흐르는 명상적인 분위기를 만들어 냅니다. 이 애니메이션의 조용한 강렬함과 흔들리지 않는 결의를 느껴 보세요. 모든 프레임이 침묵의 깊이와 적응의 유연함, 그리고 인생의 거친 물결을 헤쳐 가는 무사의 영혼을 이끄는 영원한 물줄기를 기립니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #귀멸의칼날 #물기둥 #토미오카기유 #이중노출 #우키요에스타일 #영화포스터 #LiveWallpaper #애니메이션 #LockLive

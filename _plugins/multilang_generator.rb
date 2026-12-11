@@ -4,14 +4,14 @@
 #
 # 现有站点是"单 URL、单文件内混排多语言"结构：每篇壁纸文章的正文用
 # `{% include wallpage-action-XX.md %}` 作为语言分隔标记，把英语 / 繁体 / 印地语 /
-# 日语 / 简体 等片段拼接在同一个 markdown 文件里。
+# 日语 / 简体 / 韩语 等片段拼接在同一个 markdown 文件里。
 #
 # 本生成器在构建时：
 #   1. 按标记把每篇文章拆成各语言独立片段；
 #   2. 默认语言（英语）沿用原始 URL（根路径），正文只保留英语片段（去掉其它语言）；
 #   3. 其它语言生成带前缀的独立页面（/zh/、/tw/、/ja/、/hi/、/ko/），
 #      源站缺少对应语言片段时回退到英语正文并标记 translation_missing；
-#      源站完全没有该语言内容（如韩语）时输出占位提示；
+#      源站完全没有该语言内容时输出占位提示；
 #   4. 首页、关于、标签、教程、月份索引等页面同样克隆出各语言带前缀版本；
 #   5. 为每个页面写入 lang / lang_prefix / html_lang / alternates，供模板与 hreflang 使用。
 module Jekyll
@@ -34,6 +34,14 @@ module Jekyll
     def path
       data["permalink"] || relative_path
     end
+
+    # 克隆页的内容是 markdown 源码（含 {% include %} 等 liquid 标签），
+    # 但 @name 为 "index.html"，Jekyll 默认不对 .html 页面应用 markdown converter。
+    # 覆盖 extname 使其返回 ".md"，让 Jekyll::Renderer#converters 匹配到
+    # markdown converter，从而在渲染管道中正确执行 markdown → HTML 转换。
+    def extname
+      ".md"
+    end
   end
 
   class MultilangGenerator < Generator
@@ -41,7 +49,7 @@ module Jekyll
     priority :low
 
     MARKER_RE   = /\{%\s*include\s+wallpage-action-([a-z]+)\.md\s*%\}/
-    HEADING_RE  = /\A#\s/ # 文章段落标题（"# " 加空格），用于与 "#tag" 话题行区分
+    HEADING_RE  = /\A\#{1,2}\s/ # 文章段落标题（"# " 或 "## " 加空格），用于与 "#tag" 话题行区分
     WALLPAPER_COLLECTIONS = %w(iphone-wallpaper ipad-wallpaper).freeze
     ARTICLE_LAYOUTS       = %w(post-wallpaper post-wallpaper-ipad).freeze
     MONTH_LAYOUTS         = %w(iphone_month ipad_month).freeze
@@ -76,7 +84,9 @@ module Jekyll
 
           url        = doc.url
           alternates = build_alternates(url)
-          sections   = split_sections(doc.content.to_s)
+          content    = doc.content.to_s
+
+          sections   = split_sections(content)
 
           if sections.empty?
             # 未分语言的单语文章：仅打上默认语言标记。
@@ -89,6 +99,10 @@ module Jekyll
           # 默认（英语）页面保留原 URL，正文替换为英语片段。
           doc.content = default_body
           mark_default(doc, url, alternates)
+
+          # 把各语言标题（取自正文小标题）挂到英语 doc 上，供首页各语言网格展示本地化标题。
+          # 键为语言代码（en/sc/tc/jp/in/ko），值为该语言标题；缺译的沿用英语标题。
+          doc.data["localized_titles"] = localized_titles(sections, default_body)
 
           @others.each do |lang|
             body, missing = section_for(lang, sections, default_body)
@@ -103,6 +117,8 @@ module Jekyll
             data["permalink"]           = "#{lang["prefix"]}#{url}"
             data["alternates"]          = alternates
             data["translation_missing"] = missing
+            # 标题取自该语言正文段落的小标题（# No.日期 主题），而非沿用英语 frontmatter 标题
+            data["title"] = extract_title(body) || doc.data["title"]
 
             @site.pages << MultilangPage.new(@site, body, data)
           end
@@ -164,15 +180,35 @@ module Jekyll
         d["html_lang"]  = lang["html_lang"]
         d["permalink"]  = "#{lang["prefix"]}#{url}"
         d["alternates"] = alternates
+        # 首页（/）的浏览器/SEO 标题、描述、关键词按语言本地化，取自 i18n home.*
+        apply_home_seo(d, lang["code"]) if url == "/"
         @site.pages << MultilangPage.new(@site, content, d)
       end
     end
 
-    def mark_default(obj, _url, alternates)
+    def mark_default(obj, url, alternates)
       obj.data["lang"]        = @default["code"]
       obj.data["lang_prefix"] = ""
       obj.data["html_lang"]   = @default["html_lang"]
       obj.data["alternates"]  = alternates
+      # 默认（英语）首页的 SEO 字段同样按 i18n home.* 本地化，保持与克隆页一致
+      apply_home_seo(obj.data, @default["code"]) if url == "/"
+    end
+
+    # 为首页 data 写入本地化 SEO 字段（title / description / keyword），取自 i18n home.*；
+    # 缺 key 时不覆盖（保留原有值）。
+    def apply_home_seo(data, lang_code)
+      home = (@i18n[lang_code] || {})["home"] || {}
+      data["title"]       = home["title"] if home["title"]
+      data["description"] = home["description"] if home["description"]
+      data["keyword"]     = home["keywords"] if home["keywords"]
+      data["is_home"]     = true
+    end
+
+    # 首页（/）在指定语言下的浏览器/SEO 标题，取自 i18n home.title；
+    # 无该 key 时返回 nil（回退 site.title）。
+    def home_title(lang_code)
+      (@i18n[lang_code] || {})["home"]&.fetch("title", nil)
     end
 
     def build_alternates(url)
@@ -189,8 +225,12 @@ module Jekyll
     # 取某语言的文章正文；返回 [正文, 是否为缺译占位]
     def section_for(lang, sections, default_body)
       marker = lang["marker"].to_s
+      # 优先按 marker（如 en/sc/tc/jp/in/ko）匹配正文片段
       return [sections[marker], false] if !marker.empty? && sections.key?(marker)
-      # 源站完全没有该语言内容（marker 为空，如韩语）：输出占位提示
+      # 兼容旧文章：源站曾以语言代码（如 ko）而非 marker 标记片段，
+      # marker 非空但 sections 中只有代码键时仍能找到对应片段
+      return [sections[lang["code"].to_s], false] if sections.key?(lang["code"].to_s)
+      # 源站完全没有该语言内容（marker 为空）：输出占位提示
       return [placeholder_body(lang), true] if marker.empty?
       # 个别文章缺少该语言片段：回退英语正文并标记
       [default_body, true]
@@ -202,11 +242,33 @@ module Jekyll
       %(<p class="translation-pending">#{note}</p>\n)
     end
 
+    # 从某语言正文 markdown 中提取标题：取第一个一级/二级小标题行（# 或 ##）的文字。
+    # 各语言段落标题形如 "# No.20251216 我獨自升級 程肖宇 動態壁紙"，去掉井号与前置空格即为该语言标题。
+    # 若正文无小标题（如缺译占位 / 回退英语正文），返回 nil，由调用方回退 frontmatter 标题。
+    def extract_title(body)
+      line = body.to_s.lines.find { |l| HEADING_RE.match?(l.lstrip) }
+      return nil unless line
+      line.strip.sub(/\A\#{1,2}\s*/, "").strip
+    end
+
+    # 构建 {语言代码 => 该语言标题} 映射，供首页各语言网格展示本地化标题。
+    # 默认（英语）用 frontmatter 标题；其它语言取自各自正文小标题，缺译的回退英语。
+    def localized_titles(sections, default_body)
+      titles = {}
+      titles[@default["code"].to_s] = extract_title(sections[@default["marker"].to_s] || sections.values.first)
+      @others.each do |lang|
+        body, missing = section_for(lang, sections, default_body)
+        next if body.nil?
+        titles[lang["code"].to_s] = missing ? titles[@default["code"].to_s] : extract_title(body)
+      end
+      titles
+    end
+
     # ---------- 文章按标记拆分 ----------
     # 返回 Hash{marker_code => 该语言的完整 markdown（正文 + 行动号召 include + 话题标签）}
     def split_sections(content)
       matches = []
-      content.to_enum(:scan, MARKER_RE).each { matches << Regexp.last_match }
+      content.scan(MARKER_RE) { matches << Regexp.last_match }
       return {} if matches.empty?
 
       segs = []
@@ -226,6 +288,9 @@ module Jekyll
         body = split_segment(seg)[1].to_s.strip
         tags = (i + 1 < segs.length ? tags_parts[i + 1] : trailing_tags).to_s.strip
 
+        # 保留 markdown 源码（含 {% include %} 等 liquid 标签），不在此处提前渲染。
+        # 由 MultilangPage 的 converter 覆盖在 Jekyll 渲染管道中执行
+        # markdown → HTML 转换，与默认 page 渲染顺序一致（先 liquid 后 converter）。
         piece = body.dup
         piece << "\n\n#{marker}"
         piece << "\n\n#{tags}" unless tags.empty?

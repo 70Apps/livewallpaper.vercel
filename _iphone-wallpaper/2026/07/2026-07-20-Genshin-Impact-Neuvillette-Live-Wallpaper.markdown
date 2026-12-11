@@ -59,3 +59,13 @@ tags: [Genshin Impact, Neuvillette, Hydro Dragon]
 
 
 #原神 #水龙王 #涂鸦 #水龙 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260720 원신 느비예트 (그래피티 배경 벽 앞의 쿨한 느비예트)
+
+💧 느비예트가 활기 넘치는 그래피티 벽 앞에서 우아하게 서 있습니다. 그의 물 원소의 힘이 흐르는 물처럼 넘실거리죠. 다채로운 스트리트 아트는 세련된 푸른 의상과 대비를 이루며 고귀한 우아함과 현대 도시의 에너지가 어우러진 놀라운 비주얼을 완성합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #원신 #느비예트 #그래피티 #수룡 #LiveWallpaper #LockLive #xLiveWallpaper

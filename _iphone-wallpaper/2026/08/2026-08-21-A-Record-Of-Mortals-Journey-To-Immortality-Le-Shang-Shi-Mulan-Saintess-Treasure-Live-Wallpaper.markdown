@@ -54,3 +54,13 @@ With a flick of her jade wrist, the Mulan Saintess reveals why the cultivation w
 {% include wallpage-action-sc.md %}
 
 #凡人修仙传 #乐上师 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260821 범인수선전 악상사 우리 모란 성녀의 보물은 대단하다 하니 라이브 배경화면
+
+옥 같은 손목을 가볍게 휘두르며 모란 성녀는 왜 수련계가 그녀의 이름을 두려움 섞인 경외로 속삭이는지 보여 준다. 악상사는 떠 있는 산봉우리 꼭대기에 서 있고, 그녀의 성보는 원초의 기운을 뿜어 구름을 오로라 빛으로 물들인다. 이것은 흔한 법기가 아니다. 혼돈의 시작에 벼려진 하늘을 거스르는 지보로, 생각 하나로 산을 부수고 마를 봉인할 수 있다. 영압이 해일처럼 퍼져 나갈 때, 이 배경화면은 자기 힘이 강한지를 묻지 않고 세상에 감히 시험할 범인이 있는지를 묻는 성녀의 오싹한 위엄을 담는다. 🏔️🔮⚡
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #LiveWallpaper #LockLive #xLiveWallpaper #범인수선전 #악상사 #애니 #선협 #모란성녀

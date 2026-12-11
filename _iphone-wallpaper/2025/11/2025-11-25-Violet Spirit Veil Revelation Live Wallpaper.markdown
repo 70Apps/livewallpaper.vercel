@@ -53,3 +53,15 @@ tags : []
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王
+
+# No.20251125🌸자령선자 베일 해금 라이브 배경화면
+
+🌙달빛이 물처럼 내리고, 자령이 가만히 베일을 걷어낸다
+
+💫 신성한 미인이 드러나며, 눈빛에 별까지 질색을 시킨다
+
+🖼️베일 물리 시뮬레이션/머리카락 바람에 날림/영기 광점
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper

@@ -56,3 +56,11 @@ tags : [Doraemon]
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王 #LiveWallpaper #xLiveWallpaper #多啦A梦 #可爱 #Yeah #胜利手势 #壁纸友善 #时间区域 #顶部设计 #蓝猫 #机器猫
+
+# No.20260412 도라emon 귀여운 Yeah 제스처 윗부분 시간 영역 라이브 배경화면
+
+사랑스러운 로봇 고양이 도라emon이 돌아왔고, 둥근 작은 발로 즐거운 "Yeah!" 평화 신호를 낸다🌟. 그의 큰 반짝이는 눈과 클래식 빨간 목걸이 방울이 순수한 기쁨으로 빛난다. 벽지의 윗부분은 깔끔한 어두운 시간 표시 영역으로 신중하게 설계되어, 휴대폰 잠금화면과 메인화면 모두에 완벽하게 어울린다. 더 이상 시계가 가려지거나 알림이 덮이지 않는다, 단지 도라emon의 순수한 귀여움이 매번 시선을 끌린다💫.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #도라emon #귀여움 #yeah #평화 #평화신호 #시간 #영역 #위치 #로봇 #고양이

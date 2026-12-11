@@ -46,3 +46,11 @@ Q版可愛佐羅站在甲板上，拔刀在手，準備迎接下一場冒險戰�
 {% include wallpage-action-sc.md %}
 
 #海贼王 #佐罗 #Q版 #LockLive #实况全能王
+
+# No.20260429 원피스 chibi 조로 전투 준비 라이브 배경화면
+
+Cute Q-version Zoro stands on the deck, sword in hand and ready to strike, with a playful battle-ready energy in every pose. 🌊⚔️
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #원피스 #조로 #chibi #전투준비 #카메라 #배 #sword

@@ -36,3 +36,11 @@ A shimmering Rei Ayanami appears in her sleek battle suit, offering a gentle smi
 
 {% include wallpage-action-sc.md %}
 #绫波丽 #EVA #福音战士 #LockLive #实况全能王
+
+# No.20260430 EVA 아야나미 레이 전투복 귀여운 미소 라이브 배경화면
+
+Cute Ayanami Rei in her NERV battle suit, with a sweet and gentle smile that contrasts beautifully with her serious combat gear. A moment of quiet warmth amidst the battle. 🌸
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #EVA #아야나미레이 #전투복 #귀여운미소 #NERV #애니

@@ -50,3 +50,13 @@ Step into the breathtaking world of this spectacular Demon Slayer Mitsuri Kanroj
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #MitsuriKanroji #LoveHashira #KimetsuNoYaiba #PinkDragon #AnimeCharacter #xLiveWallpaper
+
+# No.20260620 귀멸의 칼날 칸로지 미츠리 사랑 기둥 핑크 드래곤 토템
+
+## 💚🐉 분홍빛 거대 용 토템 아래 사랑 기둥 칸로지 미츠리의 멋진 등장을 지켜보세요!
+
+숨을 멎게 하는 귀멸의 칼날 칸로지 미츠리 라이브 배경화면의 장대한 세계로 들어와 보세요. 웅장한 분홍빛 거대 용 토템 아래 펼쳐지는 그녀의 멋진 등장이 담겨 있습니다. 일본 전통 미학과 현대 애니메이션 아트가 완벽하게 융합된 순간, 사랑 기둥이 비할 데 없는 우아함과 힘을 품고 모습을 드러냅니다. 매혹적인 분홍빛 거대 용 토템이 미츠리의 우아한 몸 주위를 역동적으로 휘돌고, 비늘은 신비로운 빛으로 반짝이며 벚꽃 잎이 공중에서 춤춥니다. 특유의 초록과 분홍이 섞인 머리카락이 배경을 향해 장엄하게 흐르고, 힘과 여성미를 함께 뿜어내는 상징적인 귀살대 제복이 그 매력을 더합니다. 이 매혹적인 애니메이션은 가장 사랑받는 캐릭터 중 하나를 기리며, 예술적 혁신과 귀멸의 칼날 세계를 정의하는 감정의 깊이를 결합해 캐릭터의 매력과 시리즈의 전설적 위상을 함께 담아낸 특별한 시각 경험을 선사합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #귀멸의칼날 #칸로지미츠리 #사랑기둥 #핑크드래곤 #애니캐릭터 #LockLive #xLiveWallpaper

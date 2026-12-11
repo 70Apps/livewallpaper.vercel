@@ -54,3 +54,13 @@ Through ancient ruins shrouded in mystic fog, Han Li advances with the caution o
 {% include wallpage-action-sc.md %}
 
 #凡人修仙传 #韩立 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260820 범인수선전 한리 보물 사냥 라이브 배경화면
+
+신비로운 안개에 잠긴 고대 유적 사이로 한리가 천 번의 전투가 남긴 신중함으로 나아간다. 한 도사라 불리는 전설의 수련자는 늘 하던 은둔을 미지에 대한 설렘과 맞바꿨다. 청죽운풍검은 기대에 울리고, 무너진 돌 아래에서 영보가 빛난다. 한 걸음 한 걸음이 계산된 것이고, 숨 한 번 한 번이 재어진 것이다. 수련의 세계에서 운명은 용감한 자의 편도 겁 많은 자의 편도 아니고 오직 준비된 자의 편이기 때문이다. 이 배경화면은 하늘조차 거스른 한 범인이 운명이 감춰 둔 것을 손에 넣으러 길을 떠나는 순간을 담는다. ⚔️🏺✨
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #LiveWallpaper #LockLive #xLiveWallpaper #범인수선전 #한리 #애니 #선협 #보물찾기

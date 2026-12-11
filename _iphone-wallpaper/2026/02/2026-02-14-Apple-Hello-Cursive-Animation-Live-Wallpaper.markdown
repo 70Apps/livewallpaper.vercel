@@ -58,3 +58,13 @@ download_quark : https://pan.quark.cn/s/53d15606a84e
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王 #LiveWallpaper #xLiveWallpaper #苹果 #Hello #连笔 #动画 #极简 #优雅 #洁净 #字体设计
+
+# No.20260214 애플 Hello 연필 애니메이션 라이브 배경화면
+
+✍️"Hello" 라는 단어가 매끄럽고 미니멀한 서체 애니메이션으로 화면을 흐른다🌟. 각 글자가 우아한 곡선으로 연결되며, 깨끗한 배경 위에서 부드럽게 빛난다✨. 이 우아하고 절제된 움직임은 애플의 디자인 철학을 구현한다 — 간단하고 아름답고, 깊이 생각된 애니메이션📱.
+
+🖼️서체 "Hello" 애니메이션｜매끄럽게 흐르는 글자 연결｜부드러운 글로우와 그림자 효과｜깨끗한 미니멀 배경｜우아하고 진정되는 분위기.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #애플 #Hello #연필 #애니메이션 #미니멀 #우아한 #깨끗한 #타이포그래피 #디자인

@@ -58,3 +58,13 @@ tags: [Genshin Impact, Raiden Shogun, Electro Archon]
 
 
 #原神 #雷电将军 #涂鸦 #雷神 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260718 원신 라이덴 쇼군 (그래피티 배경 벽 앞의 쿨한 라이덴 쇼군)
+
+⚡ 라이덴 쇼군이 활기 넘치는 그래피티 벽 앞에서 쿨하게 서 있습니다. 그녀의 번개 신의 눈이 강력한 힘으로 빛나죠. 다채로운 스트리트 아트는 우아한 보랏빛 기모노와 완벽한 대비를 이루며 전통과 현대 미학이 어우러진 놀라운 비주얼을 완성합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #원신 #라이덴쇼군 #그래피티 #번개신 #LiveWallpaper #LockLive #xLiveWallpaper

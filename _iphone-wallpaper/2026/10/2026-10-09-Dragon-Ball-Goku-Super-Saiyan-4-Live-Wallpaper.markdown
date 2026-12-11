@@ -56,3 +56,13 @@ Goku ka naya roop! 🔥🐉 Laal baal aur sunehri aankhein — yeh hai Super Sai
 {% include wallpage-action-in.md %}
 
 #DragonBall #Goku #SuperSaiyan4 #LiveWallpaper #xLiveWallpaper #LockLive
+
+---
+
+# No.20261009 드래곤볼 손오공 슈퍼 사이어인 4 라이브 배경화면
+
+진홍빛 털이 온몸을 뒤덮고, 금빛 눈동자가 원초의 분노로 타오른다! 🔥🐉 오공이 슈퍼 사이어인 4로 변신하는 순간을 지켜보라 — 사이어인과 대원숭이의 힘이 궁극적으로 융합되어 막을 수 없는 위엄의 오라를 뿜어낸다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #LiveWallpaper #LockLive #드래곤볼 #손오공 #슈퍼사이어인4 #애니

@@ -50,3 +50,11 @@ Step into the enchanting world of Sword of Coming with this irresistibly adorabl
 {% include wallpage-action-in.md %}
 
 #SwordOfComing #NingYao #Figure #SwordPractice #Ethereal #ChineseAnimation #LiveWallpaper #xLiveWallpaper
+
+# No.20260610 검래 영요 피규어 선기 어린 검술 연습
+
+⚔️✨ 검래의 매혹적인 세계로 들어와 보세요. 저항할 수 없이 사랑스러운 영요 피규어 라이브 배경화면입니다. 사랑스러운 미니어처 영요가 숨이 멎을 듯 우아하고 하늘 같은 품위로 검술을 연습하는 모습을 지켜보세요. 우아한 동작은 물처럼 흐르고, 섬세한 표정은 보는 이 모두를 사로잡는 신비로운 기운을 발산합니다. 정교한 공예는 옷자락의 부드러운 흔들림부터 검날의 정확한 궤적까지 그녀의 신성한 존재가 지닌 모든 미세한 결을 담아냈습니다. 이 아주 귀여운 애니메이션은 화면에 마법과 고요함을 전합니다. 모든 프레임이 무예의 경지가 지닌 아름다움과 선계의 매력, 그리고 가장 아담한 여전사 안에서도 빛나는 무한한 가능성을 찬양합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #검래 #영요 #피규어 #검술연습 #선기 #중국애니메이션 #LiveWallpaper #중국애니 #LockLive

@@ -54,3 +54,13 @@ Hand in hand, two best friends walk toward you with the brightest smiles in the 
 {% include wallpage-action-sc.md %}
 
 #哆啦A梦 #大雄 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260813 도라에몽 노비타와 도라에몽 손을 잡고 걷는 힐링 라이브 배경화면
+
+손을 꼭 잡은 두 친구가 우주의 가장 환한 미소를 띠고 걸어온다. 도라에몽의 동그란 파란 몸이 노비타 곁에서 신나게 통통 튀고, 두 사람의 우정은 어떤 걱정도 녹여버릴 온기를 뿜어낸다. 함께 내딛는 발걸음 하나하나가 알려준다 — 진짜 우정이야말로 세상에서 가장 위대한 마법이며, 미래의 어떤 도구도 누군가 곁에 있어 주는 치유의 힘을 대신할 수 없다는 것을. 이 배경화면은 한 소년과 그의 로봇 고양이 사이의 가장 순수한 인연을 담아, 매일의 행복을 화면에 전한다. 🤖💙✨
+
+{% include wallpage-action-ko.md %}
+
+#도라에몽 #노비타 #만화라이브배경화면 #잠금화면라이브 #xLiveWallpaper

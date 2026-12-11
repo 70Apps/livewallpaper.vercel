@@ -54,3 +54,15 @@ tags : [Powerpuff Girls]
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王
+
+# No.20251126🌊파워퍼프 걸스 해변 휴일 라이브 배경화면
+
+🏖️블로섬, 버블스, 버터컵이 튜브를 입고 바다 위를 조용히 떠다님
+
+🌞 부드러운 파도가 그들을 감싸고, 환한 햇살 속에서 웃음꽃이 피어나
+
+🖼️튜브 부유 애니메이션/파동 효과/캐릭터 표정 변화
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper

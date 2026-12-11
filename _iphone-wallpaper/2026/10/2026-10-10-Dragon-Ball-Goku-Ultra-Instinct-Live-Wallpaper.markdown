@@ -56,3 +56,13 @@ Goku ka sabse shaktishaali roop! ✨⚡ Chaandi ke baal, chaandi ki aankhein —
 {% include wallpage-action-in.md %}
 
 #DragonBall #Goku #UltraInstinct #LiveWallpaper #xLiveWallpaper #LockLive
+
+---
+
+# No.20261010 드래곤볼 손오공 울트라 인스팅트 라이브 배경화면
+
+은빛 머리카락이 신성한 광휘로 빛나고, 눈동자가 환상적인 은빛을 머금는다! ✨⚡ 오공이 울트라 인스팅트를 극에 이르는 순간을 지켜보라 — 생각을 초월해 오직 본능만으로 몸이 움직이며 궁극의 전사로 거듭난다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #LiveWallpaper #LockLive #드래곤볼 #손오공 #울트라인스팅트 #애니

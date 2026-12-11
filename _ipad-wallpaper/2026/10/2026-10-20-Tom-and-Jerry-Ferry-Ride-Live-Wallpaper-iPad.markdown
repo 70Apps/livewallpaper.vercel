@@ -58,3 +58,13 @@ download_quark : https://pan.quark.cn/s/f154ab836b6b
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王 #LiveWallpaper #xLiveWallpaper #猫和老鼠 #卡通
+
+# No.20261020 톰과 제리 페리 여행 라이브 배경화면
+
+🚢톰과 제리가 낡은 페리의 나무 갑판에 올라서고, 갈매기들은 이미 수평선에서 울고 있다. 제리는 난간 너머를 한 번 내다보더니 톰을 구명튜브 뒤로 끌고 가고, 둘은 나란히 자리 잡아 바다가 하늘을 갈라놓는 모습을 바라본다. 배 뒤로는 작은 물보라 구름이 흩어져 남는다⚡🚢.
+
+🖼️톰과 제리가 낡은 페리의 나무 갑판에 올라서고 갈매기들이 이미 수평선에서 울음｜제리가 난간 너머를 한 번 내다보고 톰을 구명튜브 뒤로 끌고 감｜둘이 나란히 자리 잡아 바다가 하늘을 가르는 걸 바라보고 뒤로 작은 물보라 구름이 남음.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #LockLive #xLiveWallpaper #LiveWallpaper #톰과제리 #카툰

@@ -50,3 +50,11 @@ Step into the charming world of Sword of Coming with this irresistibly cute Chen
 {% include wallpage-action-in.md %}
 
 #SwordOfComing #ChenPingAn #Figure #BoxingPractice #Cute #ChineseAnimation #LiveWallpaper #xLiveWallpaper
+
+# No.20260609 검래 진평안 피규어 귀여운 권법 연습
+
+🥊✨ 검래의 매력적인 세계로 들어와 보세요. 저항할 수 없이 귀여운 진평안 피규어 라이브 배경화면입니다. 어린 핑안이 강한 집중력과 결의로 권법을 연습하는 모습을 지켜보세요. 작은 주먹이 놀라운 기세로 허공을 가르고, 초점이 맞춰진 표정은 작은 체구에도 진정한 무도가의 마음을 보여 줍니다. 정교한 공예는 살짝 찌푸린 눈썹부터 정확하게 잡은 자세까지 그의 헌신의 모든 결을 담아냈습니다. 이 아주 귀여운 애니메이션은 화면에 따뜻함과 영감을 전합니다. 모든 프레임이 끈기의 아름다움과 젊은 결의의 매력, 그리고 가장 작은 무사 안에도 깃든 무한한 가능성을 찬양합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #검래 #진평안 #피규어 #권법연습 #귀여움 #중국애니메이션 #LiveWallpaper #중국애니 #LockLive

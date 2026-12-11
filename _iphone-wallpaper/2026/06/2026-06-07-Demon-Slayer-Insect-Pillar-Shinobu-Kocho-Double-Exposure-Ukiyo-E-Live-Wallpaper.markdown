@@ -50,3 +50,11 @@ Step into the ethereal world of Demon Slayer's Insect Pillar - Shinobu Kocho - i
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #InsectPillar #ShinobuKocho #DoubleExposure #UkiyoEStyle #MoviePoster #LiveWallpaper #xLiveWallpaper
+
+# No.20260607 귀멸의 칼날 벌레 기둥 코쵸 시노부 이중 노출 우키요에
+
+🦋💜 가장 우아한 벌레 기둥, 코쵸 시노부의 몽환적인 세계로 들어와 보세요. 매혹적인 이중 노출 라이브 배경화면 걸작 속에서 그녀의 섬세한 존재감이 일본 전통 우키요에 예술과 현대 영화의 아름다움이 어우러진 황홀한 융합에서 피어납니다. 나비 무늬 하오리는 산들바람에 날개처럼 펄럭이고, 부드러운 미소 뒤에는 흔들리지 않는 결의가 숨어 있으며, 배경에는 떠다니는 등나무 꽃잎과 신비로운 달빛이 펼쳐집니다. 목판화 기법과 현대 영화 포스터 디자인의 능숙한 결합이 우아함과 강인함이 조화롭게 춤추는 꿈결 같은 분위기를 만들어 냅니다. 이 애니메이션의 세련된 힘과 조용한 회복력을 느껴 보세요. 모든 프레임이 섬세함의 아름다움과 정밀함의 독, 그리고 무사의 마음을 이끄는 희망의 영원한 날갯짓을 기립니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #귀멸의칼날 #벌레기둥 #코쵸시노부 #이중노출 #우키요에스타일 #영화포스터 #LiveWallpaper #애니메이션 #LockLive

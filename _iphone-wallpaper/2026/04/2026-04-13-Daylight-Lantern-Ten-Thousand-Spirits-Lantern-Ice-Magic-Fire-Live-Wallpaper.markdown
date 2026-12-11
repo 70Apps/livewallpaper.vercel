@@ -56,3 +56,11 @@ tags : [Love Beyond the Grave]
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王 #LiveWallpaper #xLiveWallpaper #白日提灯 #万灵灯 #冰系魔法 #奇幻 #陆剧 #网络剧 #女主角 #神秘
+
+# No.20260413 LoveBeyondTheGrave 만령등 얼음마법 불꽃 라이브 배경화면
+
+인기 중국 웹드라마 《Love Beyond the Grave》의 장관을 자아내는 여주가 매력적인 데뷔를 한다, 전설적인 만령등이 그녀의 손에서 빛난다🌟. 얼음 마법과 초현실적 불꽃의 황홀한 융합이 그녀 주변을 춤춘다, 회오리 부서지는 얼음이 춤추는 푸른 불꽃과 만나는 대서사시적인 힘의 전시가 펼쳐진다✨. 그녀가 냉과 열을 지배할 때, 그의 흐르는 로브가 신비한 빛을 잡는다—모든 관객을 매료한 아름다움과 원시적 마법 힘의 화상이다💫.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #LoveBeyondTheGrave #만령등 #얼음마법 #판타지 #중국드라마 #여주 #신비 #마법

@@ -50,3 +50,11 @@ Step into the flamboyant world of Demon Slayer's Sound Pillar - Tengen Uzui - in
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #SoundPillar #TengenUzui #DoubleExposure #UkiyoEStyle #MoviePoster #LiveWallpaper #xLiveWallpaper
+
+# No.20260605 귀멸의 칼날 소리 기둥 우즈이 텐겐 이중 노출 우키요에
+
+💥🎭 가장 화려한 소리 기둥, 우즈이 텐겐의 눈부신 세계로 들어와 보세요. 장관을 이루는 이중 노출 라이브 배경화면 걸작 속에서 그의 과장된 존재감이 일본 전통 우키요에 예술과 현대 영화의 웅장함이 어우러진 찬란한 융합에서 터져 나옵니다. 근육질의 몸은 자신감과 힘을 뿜어내고, 시그니처 머리띠와 한 쌍의 니치린도가 공중으로 퍼지는 선명한 색채의 폭발, 역동적인 음파와 어우러집니다. 목판화 미학과 현대 영화 포스터 디자인의 능숙한 결합이 화려함과 강인함이 장엄하게 충돌하는 짜릿한 분위기를 만들어 냅니다. 이 애니메이션의 폭발적인 에너지와 거침없는 카리스마를 느껴 보세요. 모든 프레임이 화려함이라는 예술과 팀워크의 결속, 그리고 모든 역경 앞에서 천둥처럼 울리는 결의를 기립니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #귀멸의칼날 #소리기둥 #우즈이텐겐 #이중노출 #우키요에스타일 #영화포스터 #LiveWallpaper #애니메이션 #LockLive

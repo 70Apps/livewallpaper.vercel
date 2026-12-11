@@ -50,3 +50,13 @@ Under the brilliant blue skies, amidst lush mountain forests, witness the legend
 #InitialD #ToyotaAE86 #FujiwaraTofuShop #MountainDrift #TougeRacing #JapaneseAnime #JDMCulture #xLiveWallpaper
 
 ---
+
+# No.20260529 이니셜 D 토요타 AE86 산길 드리프트
+
+{% include wallpage-action-ko.md %}
+
+## 🏔️🚗 산길의 신을 느껴보세요!
+
+맑고 푸른 하늘 아래, 울창한 산림 사이에서 전설의 후지와라 두부 가게 토요타 AE86이 구불구불한 산길을 우아하게 달리는 모습을 지켜보세요. 《이니셜 D》로 유명해진 이 상징적인 흑백 해치백은 험난한 헤어핀 코너에서 완벽한 드리프트 기술을 선보이고, 타이어는 아스팔트 위에 우아한 스키드 마크를 남깁니다. 이른 아침의 안개가 아래 계곡에서 피어오르고, 우리의 주인공 차량은 소중한 두부를 실은 채 숙련된 정확함으로 산길을 누비며 순수한 드라이빙 예술을 보여 줍니다. 산길 레이싱 문화의 짜릿함을 화면으로 직접 느껴보세요!
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #이니셜D #토요타AE86 #두부가게 #산길드리프트 #산길레이싱 #JDM #후지와라 #LiveWallpaper #JDM문화 #LockLive

@@ -46,3 +46,13 @@ Imagine a cute Q-version Batman, with his adorable cape fluttering, poised to th
 {% include wallpage-action-sc.md %}
 
 #SuperHero #Batman #QVersionBatman #Batarang #LockLive #实况全能王
+
+# No.20260427 슈퍼히어로 Q버전 배트맨 카메라에 batrang 던지는 라이브 배경화면
+
+🦇apositive 귀여운 Q버전 배트맨이 상상해보세요, 그의 귀 challenge한 망토가 흔들리며, 카메라를 향해 반짝이는 batrang을 델리고 있는 순간! 💥 이 다이나믹한 라이브 배경화면은 매번 던질 때마다 슈퍼히어로 액션을 화면에 불러온다. 다크나이트 팬들을 위한 장난기 있는 재해석에 완벽하다!
+
+🖼️Q버전 배트맨 망토 흔들림｜카메라 향해 batrang 던지는 모습｜귀 challenge한 귀여운 표현｜다이나믹한 액션 포즈.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #슈퍼히어로 #배트맨 #Q버전 #batrang #다이나믹 #액션 #귀여움

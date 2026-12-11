@@ -54,3 +54,13 @@ Beneath the crimson clouds of Akatsuki, he walks a path shrouded in shadow. Itac
 {% include wallpage-action-sc.md %}
 
 #火影忍者 #宇智波鼬 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260810 나루토 우치하 이타치 그림자 속 반역자의 영광 라이브 배경화면
+
+아카츠키의 진홍빛 구름 아래, 그는 그림자에 뒤덮인 길을 홀로 걷는다. 우치하 이타치 — 한 마을의 증오를 온몸에 짊어진 이름이지만, 그 안에는 어떤 바다보다 깊은 사랑이 숨어 있다. 사륜안은 말할 수 없는 비밀을 태우고, 스치는 눈빛 하나하나가 지키기로 맹세한 동생을 위한 말 없는 희생이다. 이 배경화면은 세상의 오해를 홀로 감당한 반역자를 담았다 — 어둠을 걸치고도 영원한 영광으로 빛나는 남자. 🌑🔥
+
+{% include wallpage-action-ko.md %}
+
+#나루토 #우치하이타치 #애니라이브배경화면 #잠금화면라이브 #xLiveWallpaper

@@ -56,3 +56,13 @@ Mario and Yoshi stand together on a mountain peak, gazing out at a cute planet i
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王 #LiveWallpaper #xLiveWallpaper #超级马里奥 #马里奥 #耀西 #经典电影海报 #动态壁纸
+
+# No.20260428 슈퍼마리오 마리오와 요시 정상 라이브 배경화면
+
+Mario and Yoshi stand together on a mountain peak, gazing out at a cute planet in the distance. The scene is reminiscent of a classic movie poster, now brought to life as a dynamic live wallpaper.
+
+🖼️Mario and Yoshi on mountain peak｜Gazing at cute planet｜Classic movie poster style｜Dynamic live wallpaper.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #슈퍼마리오 #마리오 #요시 #정상 #원반 #고전영화포스터

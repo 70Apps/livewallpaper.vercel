@@ -56,3 +56,13 @@ Sone Goku apne teesare Super Saiyan roop mein! 🔥⚡ Zameen kaanp uthti hai, a
 {% include wallpage-action-in.md %}
 
 #DragonBall #Goku #SuperSaiyan3 #LiveWallpaper #xLiveWallpaper #LockLive
+
+---
+
+# No.20261008 드래곤볼 손오공 슈퍼 사이어인 3 라이브 배경화면
+
+금빛 기운이 거칠게 솟구치고, 허리까지 흘러내린 긴 머리카락이 에너지의 폭풍이 되어 휘날린다! 🔥⚡ 오공이 한계를 넘어 슈퍼 사이어인 3으로 각성하는 순간을 지켜보라 — 대지가 흔들리고 하늘이 어두워지며, 그 전설의 금빛 갈기 한 올 한 올에서 압도적인 힘이 뿜어져 나온다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #LiveWallpaper #LockLive #드래곤볼 #손오공 #슈퍼사이어인3 #애니

@@ -56,3 +56,13 @@ tags : [Naruto]
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王 #LiveWallpaper #xLiveWallpaper #火影忍者 #卡卡西 #Q版 #可爱 #拷贝忍者 #上忍 #蒙面 #银发 #动画 #亲热天堂
+
+# No.20260424 나루토 chibi 카카시 하타케 귀여운 카피 닌자 라이브 배경화면
+
+📚chibi 카카시가 거대한 주황색 책—Icha Icha Paradise—with his signature silver hair flopping adorably over his masked face🌟. One small hand holds the book open while the other gives a lazy wave, his visible eye curving into that classic happy crescent smile✨. Even in this tiny, chibi form, the legendary Copy Ninja of Konoha exudes effortless cool, proving that greatness comes in all sizes—especially when there's a good book involved💫.
+
+🖼️chibi 카카시가 거대한 책에 기대어｜은머리가 귀여게 흔들림｜마스크로 가린 웃는 눈｜한 손으로 lazily 흔들기｜RELAXED 귀여운 카피 닌자 자세.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #나루토 #카카시하타케 #chibi #귀여움 #카피ninpo #Jonin #마스크 #은머리 #애니 #만화 #IchaIcha

@@ -1,6 +1,11 @@
 # 各语言界面文案（导航、按钮、页脚等）
 # 使用方式：{{ site.data.i18n[page.lang].nav.home }}
 en:
+  home:
+    title: xLiveWallpaper – Free iPhone & iPad Live Wallpapers
+    hero_title: xLiveWallpaper
+    description: Browse and download 200+ free live wallpapers in HD for iPhone and iPad. Movie, anime, gaming, car, nature and more — set stunning animated wallpapers with xLiveWallpaper.
+    keywords: live wallpaper, iPhone live wallpaper, iPad live wallpaper, free live wallpapers, animated wallpaper, HD wallpaper, dynamic wallpaper
   nav:
     home: Home
     app: App
@@ -38,6 +43,11 @@ en:
   translation_pending: This content is not yet available in this language.
 
 zh:
+  home:
+    title: 动态壁纸王 – 免费 iPhone 与 iPad 动态壁纸
+    hero_title: 动态壁纸王
+    description: 浏览并下载 200+ 款免费 HD 动态壁纸，支持 iPhone 与 iPad。电影、动漫、游戏、汽车、自然等丰富分类，用动态壁纸王轻松设置精美动态壁纸。
+    keywords: 动态壁纸, iPhone 动态壁纸, iPad 动态壁纸, 免费动态壁纸, 实况壁纸, 4K 壁纸, 锁屏动态壁纸
   nav:
     home: 首页
     app: 应用
@@ -75,6 +85,11 @@ zh:
   translation_pending: 此内容暂未提供简体中文版本。
 
 tw:
+  home:
+    title: xLiveWallpaper – 免費 iPhone 與 iPad 動態桌布
+    hero_title: xLiveWallpaper
+    description: 瀏覽並下載 200+ 款免費 HD 動態桌布，支援 iPhone 與 iPad。電影、動漫、遊戲、汽車、自然等豐富分類，用 xLiveWallpaper 輕鬆設定精美動態桌布。
+    keywords: 動態桌布, iPhone 動態桌布, iPad 動態桌布, 免費動態桌布, 實況桌布, 4K 桌布, 鎖屏動態桌布
   nav:
     home: 首頁
     app: 應用
@@ -112,6 +127,11 @@ tw:
   translation_pending: 此內容暫未提供繁體中文版本。
 
 ja:
+  home:
+    title: xLiveWallpaper – 無料の iPhone & iPad ライブ壁紙
+    hero_title: xLiveWallpaper
+    description: 200 以上の無料 HD ライブ壁紙を閲覧・ダウンロード。iPhone と iPad 対応。映画・アニメ・ゲーム・車・自然など多彩なカテゴリから、xLiveWallpaper で美しく動き続ける壁紙を設定。
+    keywords: ライブ壁紙, iPhone ライブ壁紙, iPad ライブ壁紙, 無料壁紙, 動画壁紙, HD 壁紙, 動的壁紙
   nav:
     home: ホーム
     app: アプリ
@@ -149,6 +169,11 @@ ja:
   translation_pending: このコンテンツの日本語版はまだ用意されていません。
 
 hi:
+  home:
+    title: xLiveWallpaper – मुफ्त iPhone और iPad लाइव वॉलपेपर
+    hero_title: xLiveWallpaper
+    description: 200+ मुफ्त HD लाइव वॉलपेपर ब्राउज़ करें और डाउनलोड करें, iPhone और iPad के लिए। सिनेमा, एनिमे, गेमिंग, कार, प्रकृति जैसी विविध श्रेणियों से चुनें — xLiveWallpaper के साथ शानदार एनिमेटेड वॉलपेपर सेट करें।
+    keywords: लाइव वॉलपेपर, iPhone लाइव वॉलपेपर, iPad लाइव वॉलपेपर, मुफ्त वॉलपेपर, एनिमेटेड वॉलपेपर, HD वॉलपेपर, डायनामिक वॉलपेपर
   nav:
     home: होम
     app: ऐप
@@ -186,6 +211,11 @@ hi:
   translation_pending: यह सामग्री अभी इस भाषा में उपलब्ध नहीं है।
 
 ko:
+  home:
+    title: xLiveWallpaper – 무료 iPhone와 iPad 라이브 배경화면
+    hero_title: xLiveWallpaper
+    description: 200개 이상의 무료 HD 라이브 배경화면을 둘러보고 다운로드하세요. iPhone과 iPad 지원. 영화·애니메이션·게임·자동차·자연 등 다양한 카테고리를 선택해 xLiveWallpaper로 아름다운 애니메이션 배경화면을 설정하세요.
+    keywords: 라이브 배경화면, iPhone 라이브 배경화면, iPad 라이브 배경화면, 무료 배경화면, 애니메이션 배경화면, HD 배경화면, 동적 배경화면
   nav:
     home: 홈
     app: 앱

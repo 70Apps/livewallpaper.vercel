@@ -56,3 +56,13 @@ tags : [Dragon Ball]
 {% include wallpage-action-sc.md %}
 
 #动态壁纸 #LockLive #实况全能王 #LiveWallpaper #xLiveWallpaper #七龙珠 #龟仙人 #Q版 #可爱 #太阳眼镜 #武术 #动画 #龟派气功
+
+# No.20260423 드래곤볼 chibi 귀선인 귀여운 거북이현자 라이브 배경화면
+
+🐢chibi 귀선인은 표준적인 선글라스와 긴 흰 수염을 자랑스럽게 흔들며, 작은 거북이 등판을 등에 메고 자세를 잡는다🌟. 미니어처 크기에도 전설적인 거북이현자의 눈은 그 어두운 선글라스 뒤에서 지혜와 장난기로 반짝인다✨. 한 손은 나무 막대에 닿고, 다른 손은 놀라운 근육을 자랑—심지어 chibi 형태에서도 이 선생님은 Kamehameha를 알고 있으며, 사용하는 것을 두려워하지 않는다💪.
+
+🖼️선글라스를 쓴 chibi 귀선인｜긴 흰 수염｜등 작은 거북이 등판｜나무 막대｜놀라운 근육 팔.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #드래곤볼 #귀선인 #chibi #귀여움 #선글라스 #무예 #애니 #만화 #Kamehameha

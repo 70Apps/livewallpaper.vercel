@@ -54,3 +54,13 @@ Against the infinite canvas of stars, a white phoenix takes flight. The Zeta Gun
 {% include wallpage-action-sc.md %}
 
 #高达 #Z高达 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260817 건담 제타 건담 밤하늘 아래 위풍당당 라이브 배경화면
+
+무한한 별의 캔버스를 배경으로 흰 불사조가 날아오른다. 제타 건담, 카미유 비단이 남긴 가변 기체의 걸작. 웨이브라이더 형태가 희망의 혜성처럼 우주를 가른다. 모든 변형 기구는 그리프스 전역의 비극을 속삭이고, 전쟁 자체를 끝낼 기체를 설계하느라 영혼을 쏟아부은 젊은 천재의 이야기를 품고 있다. 생체 센서가 달빛 아래에서 은은한 초록빛으로 맥동할 때, 이 배경화면은 대지와 하늘의 경계를 넘어 날아오르는 모빌슈트의 압도적인 위엄을 담아낸다. 🤖🌌🚀
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #LiveWallpaper #LockLive #xLiveWallpaper #건담 #제타건담 #애니 #모빌슈트

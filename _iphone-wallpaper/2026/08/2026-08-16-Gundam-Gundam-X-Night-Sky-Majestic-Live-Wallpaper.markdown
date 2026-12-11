@@ -54,3 +54,13 @@ Under the shattered moon's pale glow, a silver titan awakens. The Gundam X — a
 {% include wallpage-action-sc.md %}
 
 #高达 #高达X #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260816 건담 건담 X 밤하늘 아래 위엄 있는 자태 라이브 배경화면
+
+깨어진 달의 창백한 빛 아래, 은빛 거인이 깨어난다. 건담 X — 제7차 우주전쟁의 유물, 그 새틀라이트 캐논이 저장된 태양 에너지의 분노로 빛난다. 세월에 닳은 장갑의 패널 하나하나가 한때 불타오른 세계의 상처를, 뉴타입과 올드타입의 희망을 함께 짊어진 파일럿의 무게를 담고 있다. 트윈 빔 사브르 위로 달빛이 반사되는 이 배경화면은, 정복이 아닌 인류가 마침내 치유될 새 시대의 새벽을 위해 싸우는 모빌 슈트의 고독한 위엄을 담았다. 🤖🌙⚔️
+
+{% include wallpage-action-ko.md %}
+
+#건담 #건담X #애니라이브배경화면 #잠금화면라이브 #xLiveWallpaper

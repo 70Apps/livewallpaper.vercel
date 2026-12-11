@@ -50,3 +50,13 @@ Step into the spectacularly dynamic world of this amazing Demon Slayer Zenitsu A
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #ZenitsuAgatsuma #ThunderBreathing #KimetsuNoYaiba #LightningPowers #AnimeFigure #xLiveWallpaper
+
+# No.20260623 귀멸의 칼날 아가츠마 젠이츠 피규어 번개
+
+## ⚡😤 화가 난 젠이츠가 내뿜는 번개의 전율을 느껴 보세요!
+
+눈이 부시도록 역동적인 귀멸의 칼날 아가츠마 젠이츠 피규어 라이브 배경화면의 세계로 들어와 보세요. 번개의 호흡을 쓰는 그가 가장 짜릿하게 화가 난 모습으로 등장합니다. 평소 겁 많은 젠이츠가 분노에 사로잡히면 날카로운 힘으로 변하는 순간, 눈부신 노란 번개가 온몸을 감싸며 요란하게 튀어 오릅니다. 금발은 전기 에너지로 곤두서고, 눈은 강한 결의로 빛나며, 번개의 호는 뻗은 두 손 사이에서 거칠게 춤춥니다. 생생한 전기 효과가 맥동하는 황금빛으로 장면을 밝혀 아드레날린과 흥분이 가득한 분위기를 만들어 냅니다. 평소 소심한 성격과 달리, 이 분노의 변신은 한계까지 몰렸을 때 그 안에 숨은 놀라운 힘을 보여 줍니다. 이 매혹적인 애니메이션은 가장 사랑받는 코믹하면서도 강렬한 캐릭터 중 하나를 기리며, 유머와 숨 막히는 액션을 결합해 가장 드라마틱한 분노의 폭발 속에서 번개의 호흡 일의 형의 온 힘을 쏟아내는 젠이츠를 담아냅니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #귀멸의칼날 #아가츠마젠이츠 #번개의호흡 #번개파워 #애니피규어 #LockLive #xLiveWallpaper

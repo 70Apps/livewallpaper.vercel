@@ -54,3 +54,13 @@ In the heart of Midgar's slums, she stands as both warrior and beacon. Tifa Lock
 {% include wallpage-action-sc.md %}
 
 #最终幻想 #蒂法 #动态壁纸 #LockLive #实况全能王
+
+---
+
+# No.20260811 파이널 판타지 티파 록하트 주먹의 바람과 다정한 빛 라이브 배경화면
+
+미드가르 빈민가의 한복판에서, 그녀는 전사이자 등불로 서 있다. 티파 록하트의 주먹에는 강철을 부수는 힘이 깃들어 있고, 그 미소에는 가장 추운 밤도 녹이는 온기가 있다. 그녀가 내지르는 주먹 하나하나가 희망의 선언이다 — 신라의 그림자에 삼켜진 세상에서도 인간의 빛은 꺼지지 않는다는 다짐. 이 배경화면은 몸으로 싸우고 마음으로 치유하는 한 여자의 두 얼굴을 담았다. 🥊✨
+
+{% include wallpage-action-ko.md %}
+
+#파이널판타지 #티파록하트 #게임라이브배경화면 #잠금화면라이브 #xLiveWallpaper

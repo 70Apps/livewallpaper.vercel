@@ -51,3 +51,11 @@ Step into the mesmerizing world of Demon Slayer's enigmatic Snake Pillar - Iguro
 {% include wallpage-action-in.md %}
 
 #DemonSlayer #SnakePillar #Iguro #Cinematic #DoubleExposure #UkiyoEStyle #MoviePoster #xLiveWallpaper
+
+# No.20260601 귀멸의 칼날 뱀 기둥 이구로 시네마틱 우키요에
+
+🐍✨ 신비로운 뱀 기둥, 이구로 오바나이의 세계로 들어와 보세요. 숨을 멎게 하는 이중 노출 라이브 배경화면 걸작 속에서 뱀처럼 우아한 모습이 신비한 수호자처럼 어둠 속에서 떠오릅니다. 흩날리는 벚꽃잎과 은은한 달빛을 배경으로, 그의 특별한 오드아이 눈동자가 기묘할 만큼 강렬하게 빛납니다. 우키요에에서 영감을 받은 영화적 연출은 일본 전통 목판화의 미학과 현대적인 시네마 감각을 절묘하게 어우러, 현실과 꿈이 자연스럽게 뒤섞이는 환상적인 분위기를 빚어냅니다. 뱀 동료는 고대 사원의 장면을 미끄러지듯 누비고, 그의 흐르는 옷자락은 바람 속 살아 있는 비단처럼 춤을 춥니다. 이 영화 포스터 스타일 애니메이션의 최면적인 아름다움을 느껴 보세요. 모든 프레임이 헌신과 희생, 그리고 무사와 오랜 전통 사이의 영원한 유대를 이야기합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #귀멸의칼날 #뱀기둥 #이구로 #시네마틱 #이중노출 #우키요에스타일 #영화포스터 #LiveWallpaper #애니메이션 #뱀의기운

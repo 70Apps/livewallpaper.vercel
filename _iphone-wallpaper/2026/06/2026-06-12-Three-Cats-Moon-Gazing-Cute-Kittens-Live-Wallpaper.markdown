@@ -50,3 +50,11 @@ Step into the enchanting world of this irresistibly charming three cats moon gaz
 {% include wallpage-action-in.md %}
 
 #ThreeCats #Kittens #MoonGazing #CuteCats #CatWallpaper #AdorablePets #LiveWallpaper #xLiveWallpaper
+
+# No.20260612 세 고양이의 달맞이 사랑스러운 아기 고양이들
+
+🐱🌕 저항할 수 없이 매력적인 세 고양이 달맞이 라이브 배경화면의 환상적인 세계로 들어와 보세요. 세 마리 아주 귀여운 아기 고양이가 환한 달빛 아래 나란히 앉아, 하늘의 둥근 달을 커다랗게 뜬 눈으로 신기하게 바라봅니다. 달 그림자에 앞발을 뻗는 호기심 많은 줄무늬 고양이부터 평화롭게 몸을 둥글게 말고 있는 복슬복슬한 흰 고양이까지 저마다 매력을 뽐내고, 세 번째 친구는 부드러운 앞발짓으로 장난스러운 기운을 더합니다. 은은한 달빛이 이들을 신비로운 은빛으로 감싸 고요함과 함께함의 마법 같은 분위기를 만들어 냅니다. 이 사랑스러운 애니메이션은 화면에 평화와 따뜻함을 전합니다. 모든 프레임이 밤의 순간이 지닌 아름다움과 고양이 친구들 사이의 유대, 그리고 달의 시선 아래 나누는 조용한 사색의 평온한 기쁨을 찬양합니다.
+
+{% include wallpage-action-ko.md %}
+
+#라이브배경화면 #잠금화면라이브 #xLiveWallpaper #세고양이 #아기고양이 #달맞이 #귀여운고양이 #고양이배경화면 #사랑스러운반려동물 #LiveWallpaper #달빛 #LockLive
