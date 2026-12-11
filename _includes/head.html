@@ -1,7 +1,7 @@
 <head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta http-equiv='content-language' content='en-us'>
+  <meta http-equiv='content-language' content='{{ page.html_lang | default: "en" }}'>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
 
@@ -23,6 +23,15 @@
   <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url_root }}">
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url_root }}">
+  {%- if page.alternates %}
+  {%- for alt in page.alternates %}
+  <link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.url | prepend: site.baseurl | prepend: site.url_root }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ page.alternates[0].url | prepend: site.baseurl | prepend: site.url_root }}">
+  {%- endif %}
+  {%- if page.translation_missing %}
+  <meta name="robots" content="noindex,follow">
+  {%- endif %}
   <meta name="keywords" content="{{ page.keyword }}" />
 <!--
    Open Graph Meta Tags

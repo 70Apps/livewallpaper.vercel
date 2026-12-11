@@ -288,6 +288,22 @@ ul.site-tags-list li a {
   }
 }
 
+/* 手机端：下载按钮改为上下排列，避免左右排列超出页面宽度 */
+@include media-query($on-palm) {
+  .page-content-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .page-content-buttons a {
+    display: flex;
+    width: 100%;
+    margin: 0 0 $spacing-4 0;
+    box-sizing: border-box;
+  }
+}
+
 .pagination {
   clear: both;
 }

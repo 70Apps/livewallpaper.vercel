@@ -1,0 +1,223 @@
+# 各语言界面文案（导航、按钮、页脚等）
+# 使用方式：{{ site.data.i18n[page.lang].nav.home }}
+en:
+  nav:
+    home: Home
+    app: App
+    tutorial: Tutorial
+    about: About
+    download: Download
+    tags: Tags
+    contact: Contact Us
+    language: Language
+  hero:
+    subtitle: iPhone Live Wallpapers
+    download_app: Download iPhone App
+    join_vip: Join VIP Club
+    stat_wallpapers: Wallpapers
+    stat_hd: Ultra HD
+    stat_updates: Updates
+  sections:
+    iphone: iPhone Collections
+    ipad: iPad Collections
+  post:
+    join_vip: Join Club Now
+    download_app: Download iPhone App
+    download_app_ipad: Download iPad App
+    related: Related Posts
+    all_tags: All Tags
+  month:
+    suffix: ""
+    subtitle: Live wallpapers updated this month
+  footer:
+    home: Home
+    about: About
+    tags: Tags
+    contact: Contact Us
+  tutorial_url: /tutorial/How-To-Setup-Live-Wallpaper-English.html
+  translation_pending: This content is not yet available in this language.
+
+zh:
+  nav:
+    home: 首页
+    app: 应用
+    tutorial: 教程
+    about: 关于
+    download: 下载
+    tags: 标签
+    contact: 联系我们
+    language: 语言
+  hero:
+    subtitle: iPhone 实况壁纸
+    download_app: 下载 iPhone App
+    join_vip: 加入 VIP 俱乐部
+    stat_wallpapers: 壁纸
+    stat_hd: 超清画质
+    stat_updates: 每日更新
+  sections:
+    iphone: iPhone 壁纸合集
+    ipad: iPad 壁纸合集
+  post:
+    join_vip: 立即加入俱乐部
+    download_app: 下载 iPhone App
+    download_app_ipad: 下载 iPad App
+    related: 相关文章
+    all_tags: 全部标签
+  month:
+    suffix: "月"
+    subtitle: 本月更新的实况壁纸
+  footer:
+    home: 首页
+    about: 关于
+    tags: 标签
+    contact: 联系我们
+  tutorial_url: /tutorial/How-To-Setup-Live-Wallpaper-Chinese.html
+  translation_pending: 此内容暂未提供简体中文版本。
+
+tw:
+  nav:
+    home: 首頁
+    app: 應用
+    tutorial: 教學
+    about: 關於
+    download: 下載
+    tags: 標籤
+    contact: 聯絡我們
+    language: 語言
+  hero:
+    subtitle: iPhone 實況桌布
+    download_app: 下載 iPhone App
+    join_vip: 加入 VIP 俱樂部
+    stat_wallpapers: 桌布
+    stat_hd: 超清畫質
+    stat_updates: 每日更新
+  sections:
+    iphone: iPhone 桌布合集
+    ipad: iPad 桌布合集
+  post:
+    join_vip: 立即加入俱樂部
+    download_app: 下載 iPhone App
+    download_app_ipad: 下載 iPad App
+    related: 相關文章
+    all_tags: 全部標籤
+  month:
+    suffix: "月"
+    subtitle: 本月更新的實況桌布
+  footer:
+    home: 首頁
+    about: 關於
+    tags: 標籤
+    contact: 聯絡我們
+  tutorial_url: /tutorial/How-To-Setup-Live-Wallpaper-Chinese.html
+  translation_pending: 此內容暫未提供繁體中文版本。
+
+ja:
+  nav:
+    home: ホーム
+    app: アプリ
+    tutorial: チュートリアル
+    about: サイトについて
+    download: ダウンロード
+    tags: タグ
+    contact: お問い合わせ
+    language: 言語
+  hero:
+    subtitle: iPhone ライブ壁紙
+    download_app: iPhone アプリをダウンロード
+    join_vip: VIPクラブに参加
+    stat_wallpapers: 壁紙
+    stat_hd: ウルトラHD
+    stat_updates: 毎日更新
+  sections:
+    iphone: iPhone コレクション
+    ipad: iPad コレクション
+  post:
+    join_vip: 今すぐクラブに参加
+    download_app: iPhone アプリをダウンロード
+    download_app_ipad: iPad アプリをダウンロード
+    related: 関連記事
+    all_tags: すべてのタグ
+  month:
+    suffix: "月"
+    subtitle: 今月更新されたライブ壁紙
+  footer:
+    home: ホーム
+    about: サイトについて
+    tags: タグ
+    contact: お問い合わせ
+  tutorial_url: /tutorial/How-To-Setup-Live-Wallpaper-English.html
+  translation_pending: このコンテンツの日本語版はまだ用意されていません。
+
+hi:
+  nav:
+    home: होम
+    app: ऐप
+    tutorial: ट्यूटोरियल
+    about: परिचय
+    download: डाउनलोड
+    tags: टैग
+    contact: संपर्क करें
+    language: भाषा
+  hero:
+    subtitle: iPhone लाइव वॉलपेपर
+    download_app: iPhone ऐप डाउनलोड करें
+    join_vip: VIP क्लब जॉइन करें
+    stat_wallpapers: वॉलपेपर
+    stat_hd: अल्ट्रा HD
+    stat_updates: रोज़ अपडेट
+  sections:
+    iphone: iPhone कलेक्शन
+    ipad: iPad कलेक्शन
+  post:
+    join_vip: अब क्लब जॉइन करें
+    download_app: iPhone ऐप डाउनलोड करें
+    download_app_ipad: iPad ऐप डाउनलोड करें
+    related: संबंधित पोस्ट
+    all_tags: सभी टैग
+  month:
+    suffix: ""
+    subtitle: इस महीने अपडेट किए गए लाइव वॉलपेपर
+  footer:
+    home: होम
+    about: परिचय
+    tags: टैग
+    contact: संपर्क करें
+  tutorial_url: /tutorial/How-To-Setup-Live-Wallpaper-English.html
+  translation_pending: यह सामग्री अभी इस भाषा में उपलब्ध नहीं है।
+
+ko:
+  nav:
+    home: 홈
+    app: 앱
+    tutorial: 튜토리얼
+    about: 소개
+    download: 다운로드
+    tags: 태그
+    contact: 문의하기
+    language: 언어
+  hero:
+    subtitle: iPhone 라이브 배경화면
+    download_app: iPhone 앱 다운로드
+    join_vip: VIP 클럽 가입
+    stat_wallpapers: 배경화면
+    stat_hd: 울트라 HD
+    stat_updates: 매일 업데이트
+  sections:
+    iphone: iPhone 컬렉션
+    ipad: iPad 컬렉션
+  post:
+    join_vip: 지금 클럽 가입하기
+    download_app: iPhone 앱 다운로드
+    download_app_ipad: iPad 앱 다운로드
+    related: 관련 게시물
+    all_tags: 모든 태그
+  month:
+    suffix: "월"
+    subtitle: 이번 달 업데이트된 라이브 배경화면
+  footer:
+    home: 홈
+    about: 소개
+    tags: 태그
+    contact: 문의하기
+  tutorial_url: /tutorial/How-To-Setup-Live-Wallpaper-English.html
+  translation_pending: 이 콘텐츠의 한국어 버전은 아직 준비 중입니다.

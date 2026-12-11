@@ -3,29 +3,33 @@ layout: default
 title: xLiveWallpaper
 ---
 
+{% assign _lang = page.lang | default: 'en' %}
+{% assign lp = page.lang_prefix | default: '' %}
+{% assign t = site.data.i18n[_lang] %}
+
 <div class="home">
   <!-- Hero Section -->
   <section class="hero-section">
     <h1 class="hero-title">xLiveWallpaper</h1>
-    <p class="hero-subtitle">iPhone Live Wallpapers</p>
+    <p class="hero-subtitle">{{ t.hero.subtitle }}</p>
     
     <div class="hero-buttons">
-      <a href="{{site.app_link}}" class="btn-primary">Download iPhone App</a>
-      <a href="https://locklive.gumroad.com/l/vip" class="btn-secondary">Join VIP Club</a>
+      <a href="{{site.app_link}}" class="btn-primary">{{ t.hero.download_app }}</a>
+      <a href="https://locklive.gumroad.com/l/vip" class="btn-secondary">{{ t.hero.join_vip }}</a>
     </div>
     <!-- Stats -->
     <div class="hero-stats">
       <div class="stat-item">
         <span class="stat-value">500+</span>
-        <span class="stat-label">Wallpapers</span>
+        <span class="stat-label">{{ t.hero.stat_wallpapers }}</span>
       </div>
       <div class="stat-item">
         <span class="stat-value">4K</span>
-        <span class="stat-label">Ultra HD</span>
+        <span class="stat-label">{{ t.hero.stat_hd }}</span>
       </div>
       <div class="stat-item">
         <span class="stat-value">Daily</span>
-        <span class="stat-label">Updates</span>
+        <span class="stat-label">{{ t.hero.stat_updates }}</span>
       </div>
     </div>
   </section>
@@ -48,12 +52,12 @@ title: xLiveWallpaper
   
   <!-- iPhone Collections Section -->
   <section id="iphone-collections" class="collections-section">
-    <h2 class="section-title">iPhone Collections</h2>
+    <h2 class="section-title">{{ t.sections.iphone }}</h2>
     <div class="wallpaper-grid-container">
       <div class="wallpaper-grid">
         {% assign sorted_posts = site.iphone-wallpaper | where_exp: "item", "item.name != 'index.html'" | sort: 'date' | reverse %}
         {% for post in sorted_posts limit:36 %}
-        <a class="wallpaper-item" href="{{ post.url | prepend: site.baseurl }}">
+        <a class="wallpaper-item" href="{{ lp | prepend: site.baseurl }}{{ post.url }}">
           <div class="iphone-frame">
             <div class="iphone-notch"></div>
             <div class="iphone-screen">
@@ -83,12 +87,12 @@ title: xLiveWallpaper
 
   <!-- iPad Collections Section -->
   <section id="ipad-collections" class="collections-section">
-    <h2 class="section-title">iPad Collections</h2>
+    <h2 class="section-title">{{ t.sections.ipad }}</h2>
     <div class="wallpaper-grid-container">
       <div class="wallpaper-grid ipad-wallpaper-grid">
         {% assign sorted_posts = site.ipad-wallpaper | where_exp: "item", "item.name != 'index.html'" | sort: 'date' | reverse %}
         {% for post in sorted_posts limit:24 %}
-        <a class="wallpaper-item" href="{{ post.url | prepend: site.baseurl }}">
+        <a class="wallpaper-item" href="{{ lp | prepend: site.baseurl }}{{ post.url }}">
           <div class="ipad-frame">
             <div class="ipad-screen">
               <div class="ipad-status-bar">

@@ -21,10 +21,13 @@
   <h3 class="footer-brand">{{ site.me }}</h3>
   <p class="footer-tagline">{{ site.ad }}</p>
   <nav class="footer-nav">
-    <a href='/' class="footer-link">Home</a>
-    <a href='/about/' class="footer-link">About</a>
-    <a href='/tags/' class="footer-link">Tags</a>
-    <a href='mailto:{{ site.email }}' class="footer-link">Contact Us</a>
+    {% assign _lang = page.lang | default: 'en' %}
+    {% assign lp = page.lang_prefix | default: '' %}
+    {% assign t = site.data.i18n[_lang] %}
+    <a href='{{ lp | prepend: site.baseurl }}/' class="footer-link">{{ t.footer.home }}</a>
+    <a href='{{ lp | prepend: site.baseurl }}/about/' class="footer-link">{{ t.footer.about }}</a>
+    <a href='{{ lp | prepend: site.baseurl }}/tags/' class="footer-link">{{ t.footer.tags }}</a>
+    <a href='mailto:{{ site.email }}' class="footer-link">{{ t.footer.contact }}</a>
   </nav>
   <p class="footer-copyright">{{ site.copyright }}</p>
 </div>

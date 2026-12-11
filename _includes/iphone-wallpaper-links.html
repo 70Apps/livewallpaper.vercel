@@ -50,6 +50,9 @@
   }
 </style>
 
+{% assign _lang = page.lang | default: 'en' %}
+{% assign lp = page.lang_prefix | default: '' %}
+{% assign t = site.data.i18n[_lang] %}
 {% assign all_months = '' | split: '' %}
 {% for post in site.iphone-wallpaper %}
   {% assign ym = post.date | date: "%Y-%m" %}
@@ -69,7 +72,7 @@
       <span class="year-separator">｜</span>
       {% assign current_year = year %}
     {% endif %}
-    <a class="month-link" href="/iphone-wallpaper/{{ year }}/{{ month }}/">{{ month | plus: 0 }}月</a>
+    <a class="month-link" href="{{ lp | prepend: site.baseurl }}/iphone-wallpaper/{{ year }}/{{ month }}/">{{ month | plus: 0 }}{{ t.month.suffix }}</a>
   {% endfor %}
   {% if current_year != '' %}</div>{% endif %}
 </nav>

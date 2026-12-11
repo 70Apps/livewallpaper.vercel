@@ -1,0 +1,51 @@
+# 多语言站点注册表
+# 默认语言（英语）位于根路径，其余语言使用前缀目录
+# code     : 站点内部语言代码（用于 page.lang / i18n / 文件名）
+# prefix   : URL 前缀（英语为空字符串）
+# hreflang : SEO hreflang 值
+# html_lang: <html lang="..."> 值
+# name     : 语言切换器显示名
+# marker   : 文章正文中的语言分隔标记代码（wallpage-action-XX.md），为空表示源站无该语言内容
+# help     : 文章页使用的帮助块 include 文件名
+- code: en
+  prefix: ""
+  hreflang: en
+  html_lang: en
+  name: English
+  marker: en
+  help: wallpage-help-en.html
+- code: zh
+  prefix: /zh
+  hreflang: zh-Hans
+  html_lang: zh-Hans
+  name: 简体中文
+  marker: sc
+  help: wallpage-help-sc.html
+- code: tw
+  prefix: /tw
+  hreflang: zh-Hant
+  html_lang: zh-Hant
+  name: 繁體中文
+  marker: tc
+  help: wallpage-help-tc.html
+- code: ja
+  prefix: /ja
+  hreflang: ja
+  html_lang: ja
+  name: 日本語
+  marker: jp
+  help: wallpage-help-jp.html
+- code: hi
+  prefix: /hi
+  hreflang: hi
+  html_lang: hi
+  name: हिन्दी
+  marker: in
+  help: wallpage-help-in.html
+- code: ko
+  prefix: /ko
+  hreflang: ko
+  html_lang: ko
+  name: 한국어
+  marker: ""
+  help: wallpage-help-ko.html
