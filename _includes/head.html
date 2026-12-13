@@ -43,7 +43,7 @@
 <meta property="og:locale" content="{% if page.html_lang %}{{ page.html_lang | replace:'-','_' }}{% else %}en_US{% endif %}">
 <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
 <meta property="og:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
-<meta property="og:image" content="{% if page.ogimage %}{{ page.ogimage | escape }}{% else %}{{ page.date | date: "https://www.xlivewallpaper.com/images/%Y/%m/%Y%m%d.jpg" }}{% endif %}">
+<meta property="og:image" content="{% if page.ogimage %}{{ page.ogimage | escape }}{% elsif page.date and page.layout == 'post-wallpaper-ipad' %}{{ page.date | date: "https://www.xlivewallpaper.com/images/%Y/%m/%Y%m%d_ipad.webp" }}{% elsif page.date %}{{ page.date | date: "https://www.xlivewallpaper.com/images/%Y/%m/%Y%m%d.webp" }}{% endif %}">
 
 <!-- Twitter Meta Tags -->
 <meta name="twitter:card" content="summary_large_image">
@@ -52,7 +52,7 @@
 <meta property="twitter:url" content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url_root }}">
 <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
 <meta name="twitter:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
-<meta name="twitter:image" content="{% if page.ogimage %}{{ page.ogimage | escape }}{% else %}{{ page.date | date: "https://www.xlivewallpaper.com/images/%Y/%m/%Y%m%d.jpg" }}{% endif %}">
+<meta name="twitter:image" content="{% if page.ogimage %}{{ page.ogimage | escape }}{% elsif page.date and page.layout == 'post-wallpaper-ipad' %}{{ page.date | date: "https://www.xlivewallpaper.com/images/%Y/%m/%Y%m%d_ipad.webp" }}{% elsif page.date %}{{ page.date | date: "https://www.xlivewallpaper.com/images/%Y/%m/%Y%m%d.webp" }}{% endif %}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4189184568187692"
      crossorigin="anonymous"></script>
 
@@ -75,6 +75,62 @@
     "@type": "SearchAction",
     "target": "https://{{ site.domain }}/tags/?q={query}",
     "query-input": "required name=query"
+  }
+}
+</script>
+{% endif %}
+
+{% if page.date and page.layout == 'post-wallpaper' %}
+{% assign _vm = page.date | date: "%Y%m%d" %}
+{% capture _self %}https://www.xlivewallpaper.com{{ page.url | replace:'index.html','' }}{% endcapture %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "{{ page.title | escape }}",
+  "description": "{{ page.description | strip_html | strip_newlines | escape }}",
+  "thumbnailUrl": "https://www.xlivewallpaper.com/images/{{ page.date | date: "%Y/%m" }}/{{ _vm }}.webp",
+  "contentUrl": "https://www.xlivewallpaper.com/images/{{ page.date | date: "%Y/%m" }}/{{ _vm }}.mp4",
+  "embedUrl": "{{ _self }}",
+  "uploadDate": "{{ page.date | date: "%Y-%m-%d" }}",
+  "duration": "PT15S",
+  "hasPart": {
+    "@type": "WebPage",
+    "url": "{{ _self }}"
+  },
+  "inLanguage": "{{ page.html_lang | default: "en" }}",
+  "publisher": {
+    "@type": "Organization",
+    "name": "xLiveWallpaper",
+    "url": "https://{{ site.domain }}"
+  }
+}
+</script>
+{% endif %}
+
+{% if page.date and page.layout == 'post-wallpaper-ipad' %}
+{% assign _vm = page.date | date: "%Y%m%d" %}
+{% capture _self %}https://www.xlivewallpaper.com{{ page.url | replace:'index.html','' }}{% endcapture %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "{{ page.title | escape }}",
+  "description": "{{ page.description | strip_html | strip_newlines | escape }}",
+  "thumbnailUrl": "https://www.xlivewallpaper.com/images/{{ page.date | date: "%Y/%m" }}/{{ _vm }}_ipad.webp",
+  "contentUrl": "https://www.xlivewallpaper.com/images/{{ page.date | date: "%Y/%m" }}/{{ _vm }}_ipad.mp4",
+  "embedUrl": "{{ _self }}",
+  "uploadDate": "{{ page.date | date: "%Y-%m-%d" }}",
+  "duration": "PT15S",
+  "hasPart": {
+    "@type": "WebPage",
+    "url": "{{ _self }}"
+  },
+  "inLanguage": "{{ page.html_lang | default: "en" }}",
+  "publisher": {
+    "@type": "Organization",
+    "name": "xLiveWallpaper",
+    "url": "https://{{ site.domain }}"
   }
 }
 </script>

@@ -288,6 +288,21 @@ ul.site-tags-list li a {
   }
 }
 
+/* 视频直链下载：弱化样式，作为辅助入口（主入口为 <video> 元素） */
+.page-content-buttons a.download-video-link {
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: calc($font-size-body - 4px);
+  padding: $spacing-4 $spacing-10;
+
+  &:hover {
+    background-color: transparent;
+    color: $color-pure-white;
+    box-shadow: none;
+    transform: none;
+  }
+}
+
 /* 手机端：下载按钮改为上下排列，避免左右排列超出页面宽度 */
 @include media-query($on-palm) {
   .page-content-buttons {

@@ -37,6 +37,7 @@ layout: default
     <div class="page-content-buttons">
       <a href="https://locklive.gumroad.com/l/vip">{{ t.post.join_vip }}</a>
       <a href="{{site.app_link}}">{{ t.post.download_app_ipad }}</a>
+      <a href="{{ page.date | date: "https://www.xlivewallpaper.com/images/%Y/%m/%Y%m%d_ipad.mp4" }}" class="download-video-link" target="_blank" rel="noopener" download>Download video</a>
       </div>
       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4189184568187692"
            crossorigin="anonymous"></script>
@@ -59,7 +60,7 @@ layout: default
                 <div class="ipad-date">{{ page.date | date: "%A, %B %d" }}</div>
                 <div class="ipad-time">{{ page.date | date: "%l:%M" }}</div>
             </div>
-            <video src="{{ page.date | date: "/images/%Y/%m/%Y%m%d_ipad.mp4" }}" class="video_preview" Webkit-playsinline="true" disablePictureInPicture="true" disableRemotePlayback="true" autoplay="autoplay" loop="loop" playsinline="playsinline"></video>
+            <video src="{{ page.date | date: "/images/%Y/%m/%Y%m%d_ipad.mp4" }}" poster="{{ page.date | date: "/images/%Y/%m/%Y%m%d_ipad.webp" }}" preload="metadata" class="video_preview" Webkit-playsinline="true" disablePictureInPicture="true" disableRemotePlayback="true" autoplay="autoplay" loop="loop" playsinline="playsinline"></video>
         </div>
     </div>
 </div>
