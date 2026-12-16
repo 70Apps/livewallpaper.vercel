@@ -5,6 +5,8 @@ title: Sword Come Ning Yao Thick Paint Comic Style Live Wallpaper
 description: 20260709劍來寧姚厚塗漫畫風格壁紙，全新演繹劍來寧姚的風華
 keyword: Sword Come, Ning Yao, thick paint, comic style, live wallpaper, sword, martial arts
 tags: [Sword of Coming, Ning Yao]
+download_baidu: https://pan.baidu.com/s/1tdBl1qsy8MVxvzZh_lELEw?pwd=teag
+download_quark: https://pan.quark.cn/s/60321d3a45dc
 ---
 
 # No.20260709 劍來 寧姚（厚塗漫畫風格壁紙，全新演繹劍來寧姚的風華）

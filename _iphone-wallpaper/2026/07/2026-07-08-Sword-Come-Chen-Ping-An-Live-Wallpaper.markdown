@@ -5,6 +5,8 @@ title: Sword Come Chen Ping An Thick Paint Comic Style Live Wallpaper
 description: 20260708劍來陳平安厚塗漫畫風格壁紙，全新演繹劍來陳平安的風采
 keyword: Sword Come, Chen Ping An, thick paint, comic style, live wallpaper, sword, martial arts
 tags: [Sword of Coming, "Chen Ping'an"]
+download_baidu: https://pan.baidu.com/s/1VczuxLVT0oiao8F6x1XrjA?pwd=67d6
+download_quark: https://pan.quark.cn/s/860b8ce2f84f
 ---
 
 # No.20260708 劍來 陳平安（厚塗漫畫風格壁紙，全新演繹劍來陳平安的風采）

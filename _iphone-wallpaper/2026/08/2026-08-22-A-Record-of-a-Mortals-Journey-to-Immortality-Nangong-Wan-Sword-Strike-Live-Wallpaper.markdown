@@ -5,6 +5,8 @@ title: A Record of a Mortal's Journey to Immortality Nangong Wan Sword Strike Li
 description: No.20260822 凡人修仙傳 南宮婉 動態壁紙
 keyword: A Record of a Mortals Journey to Immortality, Nangong Wan, Han Li, 凡人修仙传, 南宫婉, 韩立, 凡人修仙傳, 南宮婉, 韓立, 仙侠, Xianxia
 tags : ["A Record of a Mortal's Journey to Immortality"]
+download_baidu: https://pan.baidu.com/s/1upQMAnJ6Ldb9DWe7Ln40Kg?pwd=34qc
+download_quark: https://pan.quark.cn/s/c9907b222cfd
 ---
 
 # No.20260822 A Record of a Mortal's Journey to Immortality Nangong Wan Sword Strike Live Wallpaper

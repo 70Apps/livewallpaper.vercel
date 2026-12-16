@@ -4,6 +4,8 @@ category : game
 title: Final Fantasy Tifa Lockhart Distance Creates Beauty Live Wallpaper
 description: No.20260827 最終幻想 蒂法 距離產生美近距離更美 動態壁紙
 keyword: Final Fantasy,TifaLockhart,最终幻想,蒂法,最終幻想,蒂法·洛克哈特,ファイナルファンタジー,ティファ·ロックハート,파이널판타지,티파
+download_baidu: https://pan.baidu.com/s/1FAJ9fJAsHUdcblpqXmtMQQ?pwd=7kkj
+download_quark: https://pan.quark.cn/s/26459dcf072e
 ---
 
 # No.20260827 Final Fantasy Tifa Lockhart Distance Creates Beauty Live Wallpaper

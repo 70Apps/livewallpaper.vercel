@@ -5,8 +5,8 @@ title: Naruto Chibi Sasuke Uchiha Graffiti Wall Live Wallpaper
 description: No.20260801 火影忍者 Q版宇智波佐助 涂鸦背景墙下的酷帅登场 动态壁纸
 keyword: Naruto,ナルト,火影忍者,宇智波佐助,Sasuke Uchiha,うちはサスケ,Chibi,ちびキャラ,Q版
 tags : [Naruto]
-download_baidu : https://pan.baidu.com/s/1JqbU9DFJ_MmWf5b5dz_F-A?pwd=live
-download_quark : https://pan.quark.cn/s/f48eb9276ca0
+download_baidu : https://pan.baidu.com/s/1E-pFiWmKrb2dH7bnmva1eQ?pwd=qmw3
+download_quark : https://pan.quark.cn/s/eed74ea1a45b
 ---
 
 # No.20260801 Naruto Chibi Sasuke Uchiha Graffiti Wall Live Wallpaper

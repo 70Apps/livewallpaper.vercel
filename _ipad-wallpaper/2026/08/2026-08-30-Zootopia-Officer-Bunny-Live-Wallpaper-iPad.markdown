@@ -5,6 +5,8 @@ title: Zootopia Officer Bunny Live Wallpaper
 description: No.20260830 疯狂动物城 兔子警官 动态壁纸
 keyword: Zootopia,Officer Bunny,疯狂动物城,兔子警官,瘋狂動物城,兔子警官,ズートピア,警官ウサギ,쿠팡동물도시,토끼경찰,ज़ूटोपिया,ऑफ़िसर बन्नी
 tags : [Zootopia, Officer Bunny, Cartoon]
+download_baidu: https://pan.baidu.com/s/1Diq5dCu2_6hBn3X6ZS667w?pwd=vakc
+download_quark: https://pan.quark.cn/s/125051dd7322
 ---
 
 # No.20260830 Zootopia Officer Bunny Live Wallpaper

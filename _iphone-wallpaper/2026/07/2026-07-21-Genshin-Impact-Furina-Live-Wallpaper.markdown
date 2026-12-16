@@ -5,6 +5,8 @@ title: Genshin Impact Furina Live Wallpaper
 description: 20260721原神不滅的審判芙寧娜壁紙，塗鴉背景牆下的不滅的審判芙寧娜酷帥登場
 keyword: Genshin Impact, Furina, Everlasting Judgment, graffiti, cool, live wallpaper
 tags: [Genshin Impact, Furina]
+download_baidu: https://pan.baidu.com/s/1_KXJWgBCi9Uu_4qFmag0SQ?pwd=89nd
+download_quark: https://pan.quark.cn/s/d312ce84d544
 ---
 
 # No.20260721 Genshin Impact Furina (Cool Furina on Graffiti Background Wall)

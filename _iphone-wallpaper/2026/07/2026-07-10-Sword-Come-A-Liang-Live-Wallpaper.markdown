@@ -5,6 +5,8 @@ title: Sword Come A Liang Thick Paint Comic Style Live Wallpaper
 description: 20260710劍來阿良厚塗漫畫風格壁紙，全新演繹劍來阿良的風采
 keyword: Sword Come, A Liang, thick paint, comic style, live wallpaper, sword, martial arts
 tags: [Sword of Coming, A Liang]
+download_baidu: https://pan.baidu.com/s/1k81wq1UUV6DnRrYIsYYISg?pwd=b9k4
+download_quark: https://pan.quark.cn/s/8e3ef6d30718
 ---
 
 # No.20260710 劍來 阿良（厚塗漫畫風格壁紙，全新演繹劍來阿良的風采）

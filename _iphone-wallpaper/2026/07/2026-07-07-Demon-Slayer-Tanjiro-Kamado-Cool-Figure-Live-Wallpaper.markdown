@@ -5,6 +5,8 @@ title: Demon Slayer Tanjiro Kamado Cool Figure Live Wallpaper
 description: 20260707鬼滅之刃-灶門炭治郎（酷炫的炭治郎手辦給你手機添加一絲活力）
 keyword: demon slayer, tanjiro kamado, anime, figure, kimetsu no yaiba, cool, energetic
 tags: [Demon Slayer, Tanjiro Kamado, Kimetsu no Yaiba]
+download_baidu: https://pan.baidu.com/s/1Vh--RbOw4pX-WvLNYiSuRA?pwd=kkve
+download_quark: https://pan.quark.cn/s/63db3cdec79d
 ---
 # No.20260707 Demon Slayer Tanjiro Kamado Cool Figure Live Wallpaper
 

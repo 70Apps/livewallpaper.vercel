@@ -5,6 +5,8 @@ title: Demon Slayer Nezuko Kamado Cute Figure Live Wallpaper
 description: 20260706鬼滅之刃-灶門禰豆子（可愛的禰豆子手辦給你手機添加一絲溫暖）
 keyword: demon slayer, nezuko kamado, anime, figure, kimetsu no yaiba, cute, warm
 tags: [Demon Slayer, Nezuko Kamado, Kimetsu no Yaiba]
+download_baidu: https://pan.baidu.com/s/1s_hlDklRiCkg0ezF2OPIZA?pwd=2ggg
+download_quark: https://pan.quark.cn/s/fcfd28c62323
 ---
 # No.20260706 Demon Slayer Nezuko Kamado Cute Figure Live Wallpaper
 

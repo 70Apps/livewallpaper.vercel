@@ -5,6 +5,8 @@ title: Genshin Impact Nahida Live Wallpaper
 description: 20260724原神小吉祥草王壁紙，塗鴉背景下的小吉祥草王酷帥登場
 keyword: Genshin Impact, Nahida, Lesser Lord Kusanali, graffiti, cool, live wallpaper
 tags: [Genshin Impact, Nahida, Dendro Archon]
+download_baidu: https://pan.baidu.com/s/1EpGtGJVPrNRCUt5u6tcoJA?pwd=knvv
+download_quark: https://pan.quark.cn/s/0388678aeeff
 ---
 
 # No.20260724 Genshin Impact Nahida (Cool Nahida on Graffiti Background Wall)

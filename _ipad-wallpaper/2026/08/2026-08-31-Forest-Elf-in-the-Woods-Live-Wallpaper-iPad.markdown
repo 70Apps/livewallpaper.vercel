@@ -5,6 +5,8 @@ title: Forest Elf in the Woods Live Wallpaper
 description: No.20260831 场景 森林里的小精灵 动态壁纸
 keyword: ForestElf,Woods Elf,场景,森林里的小精灵,場景,森林裡的小精靈,森の妖精,フォレストエルフ,숲의요정,숲의정령,जंगल की परी,वन की परी
 tags : [Fantasy, Elf, Forest]
+download_baidu: https://pan.baidu.com/s/1AEP3Mgh__yX_dYibi8hvBA?pwd=desn
+download_quark: https://pan.quark.cn/s/c32531f92682
 ---
 
 # No.20260831 Forest Elf in the Woods Live Wallpaper

@@ -4,6 +4,8 @@ category : anime
 title: Neon Genesis Evangelion Asuka Neon City Killer Gaze Live Wallpaper
 description: No.20260824 新世紀福音戰士 明日香 霓虹都市下眼神比EVA更具殺傷力 動態壁紙
 keyword: Neon Genesis Evangelion,AsukaLangleySoryu,新世纪福音战士,明日香,新世紀福音戰士,惣流·明日香·蘭格雷,新世紀エヴァンゲリオン,アスカ·ラングレー,신세기에반게리온,아스카
+download_baidu: https://pan.baidu.com/s/1njJYFEika7tDAvo6Dd0hSw?pwd=y9yk
+download_quark: https://pan.quark.cn/s/afb597654e57
 ---
 
 # No.20260824 Neon Genesis Evangelion Asuka Neon City Killer Gaze Live Wallpaper

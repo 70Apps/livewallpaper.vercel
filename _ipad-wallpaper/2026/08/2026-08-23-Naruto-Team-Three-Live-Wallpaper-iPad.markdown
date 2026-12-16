@@ -4,6 +4,8 @@ category: anime
 title: Naruto Team Three - The Spirit of Ninja Friendship Live Wallpaper
 description: No.20260823 Naruto Team Three. Dynamic scene of Team 7 with Naruto's determination, Sasuke's cool stance, and Sakura's strength. Perfect for Naruto fans.
 keyword: Naruto,Team 7,ナルト,第七班,火影忍者,漩涡鸣人,宇智波佐助,春野樱,うずまきナルト,うちはサスケ
+download_baidu: https://pan.baidu.com/s/1M77yS5fsfW_4uqgtLukkaw?pwd=i9h8
+download_quark: https://pan.quark.cn/s/3e4d103c9fe1
 ---
 
 # No.20260823 | Naruto - The Unbreakable Bonds of Team 7 | Dynamic Ninja Team Battle Stance

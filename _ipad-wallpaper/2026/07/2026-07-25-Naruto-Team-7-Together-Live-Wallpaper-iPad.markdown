@@ -5,6 +5,8 @@ title: Naruto Team 7 Together Live Wallpaper
 description: No.20260725 火影忍者 第七班 動態壁紙
 keyword: Naruto,Team 7,Uzumaki Naruto,火影忍者,漩涡鸣人,第七班,火影忍者,漩渦鳴人,第七班,NARUTO,うずまきナルト,第七班,나루토,우즈마키나루토,제7반
 tags : [Naruto, Team 7, Anime]
+download_baidu: https://pan.baidu.com/s/1jZsjANiQjctWqj9pw1jHAg?pwd=g6pn
+download_quark: https://pan.quark.cn/s/6964cee71ccc
 ---
 
 # No.20260725 Naruto Team 7 Together Live Wallpaper

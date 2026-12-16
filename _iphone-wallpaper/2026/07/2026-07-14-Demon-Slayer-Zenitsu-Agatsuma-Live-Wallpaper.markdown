@@ -5,6 +5,8 @@ title: Demon Slayer Zenitsu Agatsuma Live Wallpaper
 description: 20260714鬼滅之刃盛裝我妻善逸壁紙，酷炫的盛裝我妻善逸給你手機添加一絲活力
 keyword: Demon Slayer, Zenitsu Agatsuma, anime, cool, live wallpaper, thunder
 tags: [Demon Slayer, Zenitsu Agatsuma]
+download_baidu: https://pan.baidu.com/s/1duppoukNJLFLG-IwJMk3qQ?pwd=ciwb
+download_quark: https://pan.quark.cn/s/15db75da4a96
 ---
 
 # No.20260714 鬼滅之刃 盛裝我妻善逸（酷炫的盛裝我妻善逸給你手機添加一絲活力）

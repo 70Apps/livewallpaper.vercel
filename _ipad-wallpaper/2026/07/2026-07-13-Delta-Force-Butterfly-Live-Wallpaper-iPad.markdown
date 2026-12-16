@@ -5,6 +5,8 @@ title: Delta Force Butterfly Live Wallpaper
 description: No.20260713 三角洲行動 蝶 動態壁紙
 keyword: Delta Force,Butterfly,三角洲行动,蝶,三角洲行動,蝶,デルタフォース,蝶,델타 포스,나비,डेल्टा फोर्स,तितली
 tags : [Delta Force, Game, Action]
+download_baidu: https://pan.baidu.com/s/13PZR_8SbNKU6Bg83MV7Zcw?pwd=qymc
+download_quark: https://pan.quark.cn/s/e38179d8d7ca
 ---
 
 # No.20260713 Delta Force Butterfly Live Wallpaper

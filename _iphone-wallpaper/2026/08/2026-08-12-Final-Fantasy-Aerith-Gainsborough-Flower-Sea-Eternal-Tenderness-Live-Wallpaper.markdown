@@ -5,6 +5,8 @@ title: Final Fantasy Aerith Gainsborough Flower Sea Eternal Tenderness Live Wall
 description: No.20260812 最终幻想 艾瑞丝 花海中醒来的她，是米德加永不凋零的温柔 动态壁纸
 keyword: Final Fantasy,Aerith Gainsborough,最终幻想,艾瑞丝,最終幻想,艾瑞絲,ファイナルファンタジー,エアリス・ゲインズブール,파이널판타지,에어리스 게인즈버러
 tags : [Final Fantasy, Aerith]
+download_baidu: https://pan.baidu.com/s/1WYU1KZZIy6RtvnqBnYwIYA?pwd=eg8c
+download_quark: https://pan.quark.cn/s/4f28f74c2916
 ---
 
 # No.20260812 Final Fantasy Aerith Gainsborough Flower Sea Eternal Tenderness Live Wallpaper

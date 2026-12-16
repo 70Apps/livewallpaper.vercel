@@ -5,6 +5,8 @@ title: Street Fighter Little Red Aged Live Wallpaper
 description: No.20260728 街霸 小红 小红老了 動態壁紙
 keyword: Street Fighter,Little Red,Aged,街霸,小红,小红老了,街頭霸王,小紅,小紅老了,ストリートファイター,レッド,ショウ,ストリートファイター,레드,노인
 tags : [Street Fighter, Little Red, Aged]
+download_baidu: https://pan.baidu.com/s/1jLMz1v8_OQ0ksbB3tVLIyw?pwd=b6k4
+download_quark: https://pan.quark.cn/s/e7bf3e0e49c2
 ---
 
 # No.20260728 Street Fighter Little Red Aged Live Wallpaper

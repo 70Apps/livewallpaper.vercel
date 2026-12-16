@@ -5,6 +5,8 @@ title: FC Barcelona Football Club Mecha Warrior Live Wallpaper
 description: 20260703豪門球隊-巴薩（足球豪門標識主題機甲戰士，男人無法抗拒的力量展示）
 keyword: barcelona, football club, soccer, mecha, blaugrana, la liga, camp nou
 tags: [Barcelona]
+download_baidu: https://pan.baidu.com/s/1uqE7I7kwA_17SyBAG0J7vQ?pwd=z48r
+download_quark: https://pan.quark.cn/s/4f60bd7278c8
 ---
 # No.20260703 FC Barcelona Football Club Mecha Warrior Live Wallpaper
 

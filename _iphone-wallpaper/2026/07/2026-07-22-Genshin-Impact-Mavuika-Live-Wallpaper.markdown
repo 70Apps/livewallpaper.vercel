@@ -5,6 +5,8 @@ title: Genshin Impact Mavuika Live Wallpaper
 description: 20260722原神焚夜以炎壁紙，塗鴉背景牆下的火神瑪薇卡酷帥登場
 keyword: Genshin Impact, Mavuika, Pyro Archon, graffiti, cool, live wallpaper
 tags: [Genshin Impact, Mavuika, Pyro Archon]
+download_baidu: https://pan.baidu.com/s/1N2twP8iDzIomHnp79lulLQ?pwd=6xsa
+download_quark: https://pan.quark.cn/s/a8a6c02e72e7
 ---
 
 # No.20260722 Genshin Impact Mavuika (Cool Mavuika on Graffiti Background Wall)

@@ -5,6 +5,8 @@ title: A Record of a Mortal Journey to Immortality Farewell Kiss Live Wallpaper
 description: No.20260726 凡人修仙传 吻别 動態壁紙
 keyword: A Record of a Mortal's Journey to Immortality,Han Li,Nangong Wan,凡人修仙传,韩立,南宫婉,凡人修仙傳,韓立,南宮婉,凡人修仙伝,韓立,남궁완,범인수선전
 tags : [A Record of a Mortal's Journey to Immortality, Han Li, Nangong Wan]
+download_baidu: https://pan.baidu.com/s/1tnkJVlZOiPIVAf7xH1NQdg?pwd=6ki3
+download_quark: https://pan.quark.cn/s/2c5b37c65a7a
 ---
 
 # No.20260726 A Record of a Mortal Journey to Immortality Farewell Kiss Live Wallpaper

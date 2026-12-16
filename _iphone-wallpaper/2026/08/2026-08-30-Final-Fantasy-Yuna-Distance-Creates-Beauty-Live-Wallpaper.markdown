@@ -4,6 +4,8 @@ category : game
 title: Final Fantasy Yuna Distance Creates Beauty Live Wallpaper
 description: No.20260830 最終幻想 尤娜 距離產生美近距離更美 動態壁紙
 keyword: Final Fantasy,Yuna,最终幻想,尤娜,最終幻想,尤娜,ファイナルファンタジー,ユウナ,파이널판타지,유나
+download_baidu: https://pan.baidu.com/s/1ZRP-rV5gFkuM9vjZeYxhMw?pwd=cg1d
+download_quark: https://pan.quark.cn/s/170a6449c5f4
 ---
 
 # No.20260830 Final Fantasy Yuna Distance Creates Beauty Live Wallpaper

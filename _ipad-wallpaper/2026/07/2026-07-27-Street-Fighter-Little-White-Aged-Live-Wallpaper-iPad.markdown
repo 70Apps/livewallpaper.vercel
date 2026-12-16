@@ -5,6 +5,8 @@ title: Street Fighter Little White Aged Live Wallpaper
 description: No.20260727 街霸 小白 小白老了 動態壁紙
 keyword: Street Fighter,Little White,Aged,街霸,小白,小白老了,街頭霸王,小白,小白老了,ストリートファイター,ショウ,ストリートファイター,화이트,노인
 tags : [Street Fighter, Little White, Aged]
+download_baidu: https://pan.baidu.com/s/1uom9SAm-pW3ssJx1UT9YFg?pwd=3mva
+download_quark: https://pan.quark.cn/s/a811e8b5127d
 ---
 
 # No.20260727 Street Fighter Little White Aged Live Wallpaper

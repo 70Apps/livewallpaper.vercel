@@ -5,6 +5,8 @@ title: Gundam Zeta Gundam Night Sky Majestic Live Wallpaper
 description: No.20260817 高达 Zeta高达 夜空下的Zeta高达威武雄壮 动态壁纸
 keyword: Gundam,Zeta Gundam,高达,Z高达,高達,Z高達,ガンダム,Ζガンダム,건담,제타건담
 tags : [Gundam]
+download_baidu: https://pan.baidu.com/s/1u_ATJlDQrVbEXC5VXFa3zw?pwd=nxtt
+download_quark: https://pan.quark.cn/s/a0cd154854e5
 ---
 
 # No.20260817 Gundam Zeta Gundam Night Sky Majestic Live Wallpaper

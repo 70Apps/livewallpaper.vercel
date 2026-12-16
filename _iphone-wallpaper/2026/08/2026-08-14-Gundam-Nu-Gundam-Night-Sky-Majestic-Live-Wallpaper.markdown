@@ -5,6 +5,8 @@ title: Gundam Nu Gundam Night Sky Majestic Live Wallpaper
 description: No.20260814 高达 V高达 夜空下的高达威武雄壮 动态壁纸
 keyword: Gundam,Nu Gundam,高达,V高达,高達,V高達,ガンダム,νガンダム,건담,뉴건담
 tags : [Gundam]
+download_baidu: https://pan.baidu.com/s/1j2_bl1nddxPZqnRu1taM5Q?pwd=pi8u
+download_quark: https://pan.quark.cn/s/d91bf8076e68
 ---
 
 # No.20260814 Gundam Nu Gundam Night Sky Majestic Live Wallpaper

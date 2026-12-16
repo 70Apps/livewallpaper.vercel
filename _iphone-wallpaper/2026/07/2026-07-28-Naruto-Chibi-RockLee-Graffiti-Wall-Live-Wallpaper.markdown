@@ -5,6 +5,8 @@ title: Naruto Chibi Rock Lee Graffiti Wall Live Wallpaper
 description: No.20260728 火影忍者 Q版李洛克 涂鸦背景墙下的酷帅登场 动态壁纸
 keyword: Naruto,ナルト,火影忍者,李洛克,Rock Lee,ロック・リー,Chibi,ちびキャラ,Q版
 tags : [Naruto]
+download_baidu: https://pan.baidu.com/s/1SadNj9wLKDhZqmN9QnNYwA?pwd=75f6
+download_quark: https://pan.quark.cn/s/4057737845df
 ---
 
 # No.20260728 Naruto Chibi Rock Lee Graffiti Wall Live Wallpaper

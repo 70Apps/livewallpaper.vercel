@@ -5,6 +5,8 @@ title: Naruto Chibi Gaara Graffiti Wall Live Wallpaper
 description: No.20260725 火影忍者 Q版我爱罗 涂鸦背景墙下的酷帅登场 动态壁纸
 keyword: Naruto,ナルト,火影忍者,我爱罗,Gaara,我愛羅,があら,Chibi,ちびキャラ,Q版
 tags : [Naruto]
+download_baidu: https://pan.baidu.com/s/1gECSRoQ4ILqWI3STVJJFig?pwd=ac77
+download_quark: https://pan.quark.cn/s/3955b3d3e3b2
 ---
 
 # No.20260725 Naruto Chibi Gaara Graffiti Wall Live Wallpaper

@@ -5,6 +5,8 @@ title: Manchester City Football Club Mecha Warrior Live Wallpaper
 description: 20260701豪門球隊-曼城（足球豪門標識主題機甲戰士，男人無法抗拒的力量展示）
 keyword: manchester city, football club, soccer, mecha, citizens, premier league, etihad
 tags: [Manchester City]
+download_baidu: https://pan.baidu.com/s/1Xk6ExnafxnuLry251tybpg?pwd=zv78
+download_quark: https://pan.quark.cn/s/542aa23dea8f
 ---
 # No.20260701 Manchester City Football Club Mecha Warrior Live Wallpaper
 

@@ -4,6 +4,8 @@ category : anime
 title: Neon Genesis Evangelion Rei Ayanami Blue Hair City Glow Live Wallpaper
 description: No.20260826 新世紀福音戰士 綾波麗 藍髮映著城市微光她是零號機的靈魂與純粹 動態壁紙
 keyword: Neon Genesis Evangelion,ReiAyanami,新世纪福音战士,绫波丽,新世紀福音戰士,綾波麗,新世紀エヴァンゲリオン,綾波レイ,신세기에반게리온,아야나미레이
+download_baidu: https://pan.baidu.com/s/1XnzobmzQIzJUO4Wvn8HQ1A?pwd=upq3
+download_quark: https://pan.quark.cn/s/b188f78ce7ca
 ---
 
 # No.20260826 Neon Genesis Evangelion Rei Ayanami Blue Hair City Glow Live Wallpaper

@@ -5,6 +5,8 @@ title: Gundam Sazabi Night Sky Majestic Live Wallpaper
 description: No.20260815 高达 沙扎比 夜空下的沙扎比威武雄壮 动态壁纸
 keyword: Gundam,Sazabi,高达,沙扎比,高達,沙煞比,ガンダム,サザビー,건담,사자비
 tags : [Gundam]
+download_baidu: https://pan.baidu.com/s/1gQIun4V8-VztOMl6GGXf4A?pwd=nmpg
+download_quark: https://pan.quark.cn/s/b1c47fcc60dc
 ---
 
 # No.20260815 Gundam Sazabi Night Sky Majestic Live Wallpaper

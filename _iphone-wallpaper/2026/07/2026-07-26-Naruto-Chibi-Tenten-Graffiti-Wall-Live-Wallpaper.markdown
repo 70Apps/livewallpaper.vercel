@@ -5,6 +5,8 @@ title: Naruto Chibi Tenten Graffiti Wall Live Wallpaper
 description: No.20260726 火影忍者 Q版天天 涂鸦背景墙下的酷帅登场 动态壁纸
 keyword: Naruto,ナルト,火影忍者,天天,Tenten,テンテン,Chibi,ちびキャラ,Q版
 tags : [Naruto]
+download_baidu: https://pan.baidu.com/s/1icdyg0KFKEzDww9UBoNVdA?pwd=6r5j
+download_quark: https://pan.quark.cn/s/bed67fe698e3
 ---
 
 # No.20260726 Naruto Chibi Tenten Graffiti Wall Live Wallpaper

@@ -5,6 +5,8 @@ title: My Neighbor Totoro Live Wallpaper
 description: No.20260706 宮崎駿 龍貓 動態壁紙
 keyword: My Neighbor Totoro,Totoro,龙猫,龙猫,龍貓,龍貓,となりのトトロ,トトロ,이웃집토토로,토토로
 tags : [Studio Ghibli, Totoro]
+download_baidu: https://pan.baidu.com/s/1HQrUstAQXFvQDOE6Y0eLcw?pwd=vsd3
+download_quark: https://pan.quark.cn/s/dea8c1fbd299
 ---
 
 # No.20260706 My Neighbor Totoro Live Wallpaper

@@ -4,6 +4,8 @@ category : anime
 title: Neon Genesis Evangelion Ritsuko Akagi Human Instrumentality Key Live Wallpaper
 description: No.20260825 新世紀福音戰士 赤木律子 初號機的陰影下她掌控著人類補完的密鑰 動態壁紙
 keyword: Neon Genesis Evangelion,RitsukoAkagi,新世纪福音战士,赤木律子,新世紀福音戰士,赤木律子,新世紀エヴァンゲリオン,赤木リツコ,신세기에반게리온,아카기리츠코
+download_baidu: https://pan.baidu.com/s/10DckpdDRDwlJxqesGi_VkA?pwd=3xef
+download_quark: https://pan.quark.cn/s/e90179ee94b0
 ---
 
 # No.20260825 Neon Genesis Evangelion Ritsuko Akagi Human Instrumentality Key Live Wallpaper

@@ -5,6 +5,8 @@ title: Doraemon Afternoon Nap Live Wallpaper
 description: No.20260730 哆啦A夢 午后小憩 動態壁紙
 keyword: Doraemon,Afternoon Nap,哆啦A梦,午后小憩,哆啦A夢,午後小憩,ドラえもん,昼寝,도라에몽,낮잠,डोरेमोन,दोपहर की झपकी
 tags : [Doraemon, Anime, Fantasy]
+download_baidu: https://pan.baidu.com/s/1QjURMWWBsQb4XpODFXm4uA?pwd=ixp1
+download_quark: https://pan.quark.cn/s/f00b2e36b449
 ---
 
 # No.20260730 Doraemon Afternoon Nap Live Wallpaper

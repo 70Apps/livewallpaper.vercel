@@ -5,6 +5,8 @@ title: SpongeBob Neon Best Friends Live Wallpaper
 description: No.20260719 海綿寶寶 霓虹幻影好朋友 動態壁紙
 keyword: SpongeBob,Squidward,Patrick,海绵宝宝,派大星,海綿寶寶,派大星,スポンジボブ,パトリック,스폰지밥,패트릭,स्पंजबॉब,पैट्रिक
 tags : [SpongeBob, Cartoon, Neon]
+download_baidu: https://pan.baidu.com/s/1RzKrPg5bUISaZaQ7cWS_0g?pwd=hx3i
+download_quark: https://pan.quark.cn/s/fa3a7204e2f7
 ---
 
 # No.20260719 SpongeBob Neon Best Friends Live Wallpaper

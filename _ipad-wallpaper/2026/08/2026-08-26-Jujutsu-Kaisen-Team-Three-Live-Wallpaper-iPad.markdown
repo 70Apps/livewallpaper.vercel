@@ -5,6 +5,8 @@ title: Jujutsu Kaisen Team Three Live Wallpaper
 description: No.20260826 咒术回战 三人小队 动态壁纸
 keyword: Jujutsu Kaisen,Team Three,咒术回战,三人小队,呪術廻戦,三人小隊,呪術廻戦,三人組,주속귀전,세인조,जुजुत्सु क़ाइसें,टीम-तरीन
 tags : [Jujutsu Kaisen, Team Three, Anime]
+download_baidu: https://pan.baidu.com/s/13utp7jX4hKQlsyJpAwWjJA?pwd=v3qy
+download_quark: https://pan.quark.cn/s/f0b496b3f055
 ---
 
 # No.20260826 Jujutsu Kaisen Team Three Live Wallpaper

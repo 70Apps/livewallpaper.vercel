@@ -5,6 +5,8 @@ title: Dragon Ball Team Three Live Wallpaper
 description: No.20260827 七龙珠 三人小队 动态壁纸
 keyword: Dragon Ball,Team Three,七龙珠,三人小队,七龍珠,三人小隊,ドラゴンボール,三人組,드래곤볼,세인조,ड्रैगन बॉल,ट्रीन-टीम
 tags : [Dragon Ball, Team Three, Anime]
+download_baidu: https://pan.baidu.com/s/1Q3Me6VC0h_KhtheTUXzAPA?pwd=xjiq
+download_quark: https://pan.quark.cn/s/db76b92ddc67
 ---
 
 # No.20260827 Dragon Ball Team Three Live Wallpaper

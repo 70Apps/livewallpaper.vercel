@@ -5,6 +5,8 @@ title: The Simpsons Homer Rocking Chair Live Wallpaper
 description: No.20260721 辛普森一家 搖椅 動態壁紙
 keyword: The Simpsons,Homer Simpson,辛普森一家,霍默·辛普森,辛普森家庭,荷馬·辛普森,シンプソンズ,ホーマーシンプソン,심슨가족,호머 심슨,द सिम्पसंस,होमर सिम्पसन
 tags : [The Simpsons, Cartoon, Relaxing]
+download_baidu: https://pan.baidu.com/s/1Mv7KaH0XcIZgwQm6fupMCQ?pwd=dp2p
+download_quark: https://pan.quark.cn/s/1ac845febb2b
 ---
 
 # No.20260721 The Simpsons Homer Rocking Chair Live Wallpaper

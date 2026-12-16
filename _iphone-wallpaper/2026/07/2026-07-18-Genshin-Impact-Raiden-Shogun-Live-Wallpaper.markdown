@@ -5,6 +5,8 @@ title: Genshin Impact Raiden Shogun Live Wallpaper
 description: 20260718原神雷電將軍壁紙，塗鴉背景牆下的雷電將軍酷帥登場
 keyword: Genshin Impact, Raiden Shogun, graffiti, cool, live wallpaper, Electro Archon
 tags: [Genshin Impact, Raiden Shogun, Electro Archon]
+download_baidu: https://pan.baidu.com/s/19Mls1S8BeIXcw2DAMHgy9A?pwd=ninq
+download_quark: https://pan.quark.cn/s/d95cc1503a63
 ---
 
 # No.20260718 Genshin Impact Raiden Shogun (Cool Raiden Shogun on Graffiti Background Wall)

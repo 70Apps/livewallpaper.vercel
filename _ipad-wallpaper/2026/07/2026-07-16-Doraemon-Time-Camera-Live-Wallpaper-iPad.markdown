@@ -5,6 +5,8 @@ title: Doraemon Time Camera Live Wallpaper
 description: No.20260716 哆啦A夢 時光照相機 動態壁紙
 keyword: Doraemon,Time Camera,哆啦A梦,时光照相机,哆啦A夢,時光照相機,ドラえもん,タイムカメラ,도라에몽,타임카메라,डोरेमोन,टाइम कैमरा
 tags : [Doraemon, Anime, Fantasy]
+download_baidu: https://pan.baidu.com/s/1uN5pnyPeGyoSHBQgHF0Vpg?pwd=k541
+download_quark: https://pan.quark.cn/s/5454e56e3bd3
 ---
 
 # No.20260716 Doraemon Time Camera Live Wallpaper

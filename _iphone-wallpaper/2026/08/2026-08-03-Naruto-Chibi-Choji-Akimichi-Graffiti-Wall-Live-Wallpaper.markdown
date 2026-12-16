@@ -5,8 +5,8 @@ title: Naruto Chibi Choji Akimichi Graffiti Wall Live Wallpaper
 description: No.20260803 火影忍者 Q版秋道丁次 涂鸦背景墙下的酷帅登场 动态壁纸
 keyword: Naruto,ナルト,火影忍者,秋道丁次,Choji Akimichi,秋道チョウジ,Chibi,ちびキャラ,Q版
 tags : [Naruto]
-download_baidu : https://pan.baidu.com/s/1mgnGf5AP-vK3S2CyKWSNpQ?pwd=live
-download_quark : https://pan.quark.cn/s/6c406dbb4b53
+download_baidu : https://pan.baidu.com/s/1kEfog9hl_WIh59xQm1xYKg?pwd=7f2e
+download_quark : https://pan.quark.cn/s/0c64840f85dd
 ---
 
 # No.20260803 Naruto Chibi Choji Akimichi Graffiti Wall Live Wallpaper

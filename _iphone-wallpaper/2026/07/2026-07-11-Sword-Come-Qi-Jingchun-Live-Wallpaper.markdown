@@ -5,6 +5,8 @@ title: Sword Come Qi Jingchun Thick Paint Comic Style Live Wallpaper
 description: 20260711劍來齊靜春厚塗漫畫風格壁紙，全新演繹劍來齊靜春的風采
 keyword: Sword Come, Qi Jingchun, thick paint, comic style, live wallpaper, sword, martial arts
 tags: [Sword of Coming, Qi Jingchun]
+download_baidu: https://pan.baidu.com/s/1yoVW6Bun-oe1AMDA8Jeh8A?pwd=iu9v
+download_quark: https://pan.quark.cn/s/3dd0f483438e
 ---
 
 # No.20260711 劍來 齊靜春（厚塗漫畫風格壁紙，全新演繹劍來齊靜春的風采）

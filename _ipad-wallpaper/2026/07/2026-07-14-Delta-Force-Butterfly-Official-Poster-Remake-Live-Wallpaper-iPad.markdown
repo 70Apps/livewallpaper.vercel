@@ -5,6 +5,8 @@ title: Delta Force Butterfly Official Poster Remake Live Wallpaper
 description: No.20260714 三角洲行動 蝶 官方海報重製 動態壁紙
 keyword: Delta Force,Butterfly,三角洲行动,蝶,三角洲行動,蝶,デルタフォース,バタフライ,델타포스,나비,डेल्टा फोर्स,तितली
 tags : [Delta Force, Game, Action]
+download_baidu: https://pan.baidu.com/s/15v9uBsHS5S4J-xXybXgZww?pwd=ndiy
+download_quark: https://pan.quark.cn/s/5fb648ad3e13
 ---
 
 # No.20260714 Delta Force Butterfly Official Poster Remake Live Wallpaper

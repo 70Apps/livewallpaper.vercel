@@ -5,6 +5,8 @@ title: Naruto Chibi Kiba Inuzuka Graffiti Wall Live Wallpaper
 description: No.20260729 火影忍者 Q版犬冢牙 涂鸦背景墙下的酷帅登场 动态壁纸
 keyword: Naruto,ナルト,火影忍者,犬冢牙,Kiba Inuzuka,犬塚キバ,Chibi,ちびキャラ,Q版
 tags : [Naruto]
+download_baidu: https://pan.baidu.com/s/1pf9worVnA1GEj5hW9gG0BQ?pwd=cig8
+download_quark: https://pan.quark.cn/s/e9a640c51465
 ---
 
 # No.20260729 Naruto Chibi Kiba Inuzuka Graffiti Wall Live Wallpaper

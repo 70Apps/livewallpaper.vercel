@@ -5,6 +5,8 @@ title: Minions Going to Work Live Wallpaper
 description: No.20260715 小黃人 上班了 動態壁紙
 keyword: Minions,Banana,小黄人,小黃人,ミニオン,バナナ,미니언,바나나,मिनियन,केला
 tags : [Minions, Cartoon, Comedy]
+download_baidu: https://pan.baidu.com/s/1PKZUjCTiaxKF_hWzSxEB9w?pwd=6jcr
+download_quark: https://pan.quark.cn/s/3d465125731d
 ---
 
 # No.20260715 Minions Going to Work Live Wallpaper

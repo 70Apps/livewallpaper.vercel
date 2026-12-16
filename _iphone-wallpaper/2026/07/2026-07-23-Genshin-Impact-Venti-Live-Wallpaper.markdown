@@ -5,6 +5,8 @@ title: Genshin Impact Venti Live Wallpaper
 description: 20260723原神風神溫迪壁紙，塗鴉背景牆下的風神溫迪酷帥登場
 keyword: Genshin Impact, Venti, Anemo Archon, graffiti, cool, live wallpaper
 tags: [Genshin Impact, Venti, Anemo Archon]
+download_baidu: https://pan.baidu.com/s/1w0FKNPCrsof7I5JA8Y6gJw?pwd=1ub3
+download_quark: https://pan.quark.cn/s/a0534688ed95
 ---
 
 # No.20260723 Genshin Impact Venti (Cool Venti on Graffiti Background Wall)

@@ -5,6 +5,8 @@ title: Super Mario Moon Live Wallpaper
 description: No.20260801 超級瑪利歐 月亮 動態壁紙
 keyword: Super Mario,Moon,超级马里奥,月亮,超級瑪利歐,月亮,スーパーマリオ,月,슈퍼마리오,달,सुपर मारियो,चांद
 tags : [Super Mario, Moon, Game]
+download_baidu: https://pan.baidu.com/s/1qcQmKJvjdhguPCngSj2Kpg?pwd=he5j
+download_quark: https://pan.quark.cn/s/dfb6a8a3338c
 ---
 
 # No.20260801 Super Mario Moon Live Wallpaper

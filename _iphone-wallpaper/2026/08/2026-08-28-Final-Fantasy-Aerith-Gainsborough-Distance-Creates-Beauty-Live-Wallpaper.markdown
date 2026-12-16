@@ -5,6 +5,8 @@ title: Final Fantasy Aerith Gainsborough Distance Creates Beauty Live Wallpaper
 description: No.20260828 最終幻想 艾瑞絲 距離產生美近距離更美 動態壁紙
 keyword: Final Fantasy,AerithGainsborough,最终幻想,艾瑞丝,最終幻想,艾瑞絲·蓋恩斯巴勒,ファイナルファンタジー,エアリス·ゲインズブール,파이널판타지,에어리스
 tags : [Final Fantasy, RPG, Game]
+download_baidu: https://pan.baidu.com/s/1ENeiiu6KgW0GA0Rr9m8tHw?pwd=i99w
+download_quark: https://pan.quark.cn/s/0d597c4d62e6
 ---
 
 # No.20260828 Final Fantasy Aerith Gainsborough Distance Creates Beauty Live Wallpaper

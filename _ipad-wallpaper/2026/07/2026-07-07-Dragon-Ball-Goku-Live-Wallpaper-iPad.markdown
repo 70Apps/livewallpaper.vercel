@@ -5,6 +5,8 @@ title: Dragon Ball Goku Live Wallpaper
 description: No.20260707 七龙珠 悟空 動態壁紙
 keyword: Dragon Ball,Goku,七龙珠,悟空,七龍珠,孫悟空,ドラゴンボール,孫悟空,드래곤볼,손오공
 tags : [Dragon Ball, Goku]
+download_baidu: https://pan.baidu.com/s/1F_sbLnYZrB1JZRgBC2922g?pwd=q428
+download_quark: https://pan.quark.cn/s/236302b0aff2
 ---
 
 # No.20260707 Dragon Ball Goku Live Wallpaper

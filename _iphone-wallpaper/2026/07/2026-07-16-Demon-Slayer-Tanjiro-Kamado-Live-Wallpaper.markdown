@@ -5,6 +5,8 @@ title: Demon Slayer Tanjiro Kamado Live Wallpaper
 description: 20260716鬼滅之刃盛裝竈門炭治郎壁紙，酷炫的盛裝竈門炭治郎給你手機添加一絲活力
 keyword: Demon Slayer, Tanjiro Kamado, anime, cool, live wallpaper, swordsman
 tags: [Demon Slayer, Tanjiro Kamado]
+download_baidu: https://pan.baidu.com/s/1eVWUvdJczbQE9ByGlXAxdA?pwd=pwja
+download_quark: https://pan.quark.cn/s/c799150dacda
 ---
 
 # No.20260716 鬼滅之刃 盛裝竈門炭治郎（酷炫的盛裝竈門炭治郎給你手機添加一絲活力）

@@ -5,6 +5,8 @@ title: Zootopia Tug of War Live Wallpaper
 description: No.20260828 疯狂动物城 拉拉扯扯 动态壁纸
 keyword: Zootopia,Tug of War,疯狂动物城,拉拉扯扯,瘋狂動物城,拉扯扯扯,ズートピア,引っ張り合い,쿠팡동물도시,줄다리기,ज़ूटोपिया,टग-ऑफ़-वार
 tags : [Zootopia, Tug of War, Cartoon]
+download_baidu: https://pan.baidu.com/s/1ryG2ubAuMkQKQ7qx7GGGQA?pwd=ew3a
+download_quark: https://pan.quark.cn/s/3cd249b18c3a
 ---
 
 # No.20260828 Zootopia Tug of War Live Wallpaper

@@ -5,6 +5,8 @@ title: Spider-Man Brand New Day Live Wallpaper
 description: No.20260817 蜘蛛人 嶄新之日 動態壁紙
 keyword: Spider-Man,Brand New Day,蜘蛛侠,崭新之日,蜘蛛人,嶄新之日,スパイダーマン,ブランニューデイ,스파이더맨,브랜뉴 데이,स्पाइडर-मैन,ब्रांड न्यू डे
 tags : [Spider-Man, Brand New Day, Marvel]
+download_baidu: https://pan.baidu.com/s/13cy8stg4uheO2tTG8j-dfg?pwd=43yv
+download_quark: https://pan.quark.cn/s/b850b4e62bc4
 ---
 
 # No.20260817 Spider-Man Brand New Day Live Wallpaper

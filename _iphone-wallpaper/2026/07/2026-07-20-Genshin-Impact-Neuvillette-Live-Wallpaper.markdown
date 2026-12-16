@@ -5,6 +5,8 @@ title: Genshin Impact Neuvillette Live Wallpaper
 description: 20260720原神水龍王壁紙，塗鴉背景牆下的水龍王酷帥登場
 keyword: Genshin Impact, Neuvillette, Hydro Dragon, graffiti, cool, live wallpaper
 tags: [Genshin Impact, Neuvillette, Hydro Dragon]
+download_baidu: https://pan.baidu.com/s/1XIwPk65gx-zwyOM0KYMbPw?pwd=hrwi
+download_quark: https://pan.quark.cn/s/50591565b28f
 ---
 
 # No.20260720 Genshin Impact Neuvillette (Cool Neuvillette on Graffiti Background Wall)

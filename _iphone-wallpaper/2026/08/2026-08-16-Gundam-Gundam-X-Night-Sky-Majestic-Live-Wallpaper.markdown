@@ -5,6 +5,8 @@ title: Gundam Gundam X Night Sky Majestic Live Wallpaper
 description: No.20260816 高达 高达X 夜空下的高达X威武雄壮 动态壁纸
 keyword: Gundam,Gundam X,高达,高达X,高達,高達X,ガンダム,ガンダムX,건담,건담X
 tags : [Gundam]
+download_baidu: https://pan.baidu.com/s/10SxDu-eE8k8327nwBQpjrw?pwd=jfgf
+download_quark: https://pan.quark.cn/s/a73dd5c5f5c6
 ---
 
 # No.20260816 Gundam Gundam X Night Sky Majestic Live Wallpaper

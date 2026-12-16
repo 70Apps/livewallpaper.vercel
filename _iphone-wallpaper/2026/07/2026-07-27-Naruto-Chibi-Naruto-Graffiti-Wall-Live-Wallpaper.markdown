@@ -5,6 +5,8 @@ title: Naruto Chibi Naruto Graffiti Wall Live Wallpaper
 description: No.20260727 火影忍者 Q版鸣人 涂鸦背景墙下的酷帅登场 动态壁纸
 keyword: Naruto,ナルト,火影忍者,漩涡鸣人,Naruto Uzumaki,うずまきナルト,Chibi,ちびキャラ,Q版
 tags : [Naruto]
+download_baidu: https://pan.baidu.com/s/1Z7s4383gb7Vsb1uqPQpHPw?pwd=7gji
+download_quark: https://pan.quark.cn/s/e7275580960b
 ---
 
 # No.20260727 Naruto Chibi Naruto Graffiti Wall Live Wallpaper

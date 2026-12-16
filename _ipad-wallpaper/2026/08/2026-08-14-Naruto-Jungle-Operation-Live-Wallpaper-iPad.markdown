@@ -5,6 +5,8 @@ title: Naruto Jungle Operation Live Wallpaper
 description: No.20260814 火影忍者 叢林作戰的鳴人 動態壁紙
 keyword: Naruto,Jungle Operation,火影忍者,鸣人,叢林作戰,ナルト,ジャングル作戦,나루토,정글작전,नारुतो,जंगल ऑपरेशन
 tags : [Naruto, Jungle Operation, Anime]
+download_baidu: https://pan.baidu.com/s/1mUi7LXB64HTr0cZd0Z97Eg?pwd=f1f6
+download_quark: https://pan.quark.cn/s/31bf78f5bf1d
 ---
 
 # No.20260814 Naruto Jungle Operation Live Wallpaper

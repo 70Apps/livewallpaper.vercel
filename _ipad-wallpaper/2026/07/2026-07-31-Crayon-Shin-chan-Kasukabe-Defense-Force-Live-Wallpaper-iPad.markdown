@@ -5,6 +5,8 @@ title: Crayon Shin-chan Kasukabe Defense Force Live Wallpaper
 description: No.20260731 蠟筆小新 春日部防衛隊 動態壁紙
 keyword: Crayon Shin-chan,Kasukabe Defense Force,蜡笔小新,春日部防卫队,蠟筆小新,春日部防衛隊,クレヨンしんちゃん,カスカベ防衛隊,짱구는못말려,카스카베방위대,क्रेयॉन शिन-चैन,कासुकाबे डिफेंस फोर्स
 tags : [Crayon Shin-chan, Kasukabe Defense Force, Anime]
+download_baidu: https://pan.baidu.com/s/1GSLX0gx8epjefHaENrUiew?pwd=yse9
+download_quark: https://pan.quark.cn/s/8982c8f6cfd2
 ---
 
 # No.20260731 Crayon Shin-chan Kasukabe Defense Force Live Wallpaper

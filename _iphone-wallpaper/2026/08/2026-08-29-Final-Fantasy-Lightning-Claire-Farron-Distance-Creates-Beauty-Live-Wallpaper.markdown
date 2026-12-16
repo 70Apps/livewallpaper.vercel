@@ -4,6 +4,8 @@ category : game
 title: Final Fantasy Lightning Claire Farron Distance Creates Beauty Live Wallpaper
 description: No.20260829 最終幻想 埃克萊爾 距離產生美近距離更美 動態壁紙
 keyword: Final Fantasy,LightningClaireFarron,最终幻想,埃克莱尔,最終幻想,雷光·克萊爾·法隆,ファイナルファンタジー,ライトニング·クレア·ファロン,파이널판타지,라이트닝
+download_baidu: https://pan.baidu.com/s/1MjNOUOYeWrWp7_o8319M4A?pwd=r8sn
+download_quark: https://pan.quark.cn/s/eed450aa7fef
 ---
 
 # No.20260829 Final Fantasy Lightning Claire Farron Distance Creates Beauty Live Wallpaper
