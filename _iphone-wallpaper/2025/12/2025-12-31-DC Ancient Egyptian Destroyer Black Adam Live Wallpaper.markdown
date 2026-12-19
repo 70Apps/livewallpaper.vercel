@@ -5,6 +5,8 @@ title: DC Ancient Egyptian Destroyer Black Adam Live Wallpaper
 description: No.20251231 DC古埃及毁灭者动态壁纸
 keyword: DC, Black Adam, Ancient Egypt, Destroyer, Lightning, Power, Antihero, Shazam
 tags : [DC]
+download_baidu: https://pan.baidu.com/s/1hhP1VZYj_zuUuSv3Ub4Mcg?pwd=7q1r
+download_quark: https://pan.quark.cn/s/2f7758a415fe
 ---
 
 # No.20251231 DC Ancient Egyptian Destroyer Black Adam Live Wallpaper

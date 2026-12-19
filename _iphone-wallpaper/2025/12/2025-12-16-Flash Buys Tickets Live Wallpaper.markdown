@@ -5,6 +5,8 @@ title: Zootopia Flash Ticket Queue Live Wallpaper
 description: No.20251216 闪电买票排队记动态壁纸
 keyword: Zootopia, Flash, Sloth, Nick Wilde, Judy Hopps, Ticket, Queue, Cinema, Neon
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1VN-8OfyZOwZ6pUaNgwPiYQ?pwd=aqh3
+download_quark: https://pan.quark.cn/s/c25c0cb08a7c
 ---
 
 # No.20251216 Zootopia Flash Ticket Queue Live Wallpaper

@@ -5,6 +5,8 @@ title: DC Superman Metropolis Guardian Live Wallpaper
 description: No.20251228 DC大都会守护者超人动态壁纸
 keyword: DC, Superman, Clark Kent, Metropolis, Guardian, Red Lantern, Superhero
 tags : [DC]
+download_baidu: https://pan.baidu.com/s/1GgYt4De5y9s2Lpf_ZDgB0w?pwd=qrfm
+download_quark: https://pan.quark.cn/s/77757830ac3f
 ---
 
 # No.20251228 DC Superman Metropolis Guardian Live Wallpaper

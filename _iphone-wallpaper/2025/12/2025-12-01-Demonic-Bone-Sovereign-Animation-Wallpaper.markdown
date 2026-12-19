@@ -5,6 +5,8 @@ title: A Mortal's Journey Xuan Gu Immortal Live Wallpaper
 description: No.20251201 凡人修仙传最具人气魔仙玄骨上人动态壁纸
 keyword: A Mortal's Journey, Xuan Gu Immortal, Xianxia, Cultivation, Dark Immortal, Chinese Fantasy
 tags : ["A Record of a Mortal's Journey to Immortality"]
+download_baidu: https://pan.baidu.com/s/14pYdkmKU4zEFr7QDuUQ4Pw?pwd=5wz8
+download_quark: https://pan.quark.cn/s/8d7029201af2
 ---
 
 # No.20251201 A Mortal's Journey Xuan Gu Immortal Live Wallpaper

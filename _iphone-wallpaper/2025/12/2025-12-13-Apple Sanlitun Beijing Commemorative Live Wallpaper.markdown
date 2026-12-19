@@ -5,6 +5,8 @@ title: Beijing Apple Sanlitun Memorial Wallpaper Live Wallpaper
 description: No.20251213 北京三里屯苹果店纪念壁纸动态壁纸
 keyword: Apple, Sanlitun, Beijing, Memorial, Logo, Chinese Pattern, Cloud Pattern, Culture
 tags : []
+download_baidu: https://pan.baidu.com/s/1vsCR52lbKGKCZaZ5POyOxg?pwd=n7i6
+download_quark: https://pan.quark.cn/s/e061b439dbb4
 ---
 
 # No.20251213 Beijing Apple Sanlitun Memorial Wallpaper Live Wallpaper

@@ -1,10 +1,12 @@
 ---
 layout: post-wallpaper
-category : comics
-title: Demon Slayer Goodnight Live Wallpaper
-description: No.20251205 鬼灭之刃晚安计划动态壁纸
-keyword: Demon Slayer, Kimetsu no Yaiba, Tanjiro, Nezuko, Zenitsu, Inosuke, Goodnight, Q Version, Cute
-tags : [Demon Slayer]
+category : cartoon
+title: SpongeBob Traffic Light Trio Live Wallpaper
+description: No.20251206 海绵宝宝红绿灯三人组动态壁纸
+keyword: SpongeBob SquarePants, SpongeBob, Patrick Star, Squidward, Traffic Light, Trio, Cartoon
+tags : [SpongeBob SquarePants]
+download_baidu: https://pan.baidu.com/s/1Yfl3biiqla0Ma_GqcfI_5A?pwd=t7tm
+download_quark: https://pan.quark.cn/s/26bd8f3a5be1
 ---
 
 # No.20251205 Demon Slayer Goodnight Live Wallpaper

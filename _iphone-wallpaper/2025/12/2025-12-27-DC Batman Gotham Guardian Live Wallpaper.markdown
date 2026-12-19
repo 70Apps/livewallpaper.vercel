@@ -5,6 +5,8 @@ title: DC Batman Gotham Guardian Live Wallpaper
 description: No.20251227 DC哥谭守护者蝙蝠侠动态壁纸
 keyword: DC, Batman, Gotham, Guardian, Rain, Night, Wayne Tower, Superhero
 tags : [DC]
+download_baidu: https://pan.baidu.com/s/11MPeevgwIJOjWkYmkp8K1w?pwd=cbv4
+download_quark: https://pan.quark.cn/s/e8dbe738d8af
 ---
 
 # No.20251227 DC Batman Gotham Guardian Live Wallpaper

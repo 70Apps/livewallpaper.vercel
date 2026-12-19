@@ -5,6 +5,8 @@ title: Toy Story Andy Has New Toy Live Wallpaper
 description: No.20251226 玩具总动员安迪又有新玩具动态壁纸
 keyword: Toy Story, Andy, New Toy, Doorbell, Surprise, Toys Reaction, Disney Pixar
 tags : [Toy Story]
+download_baidu: https://pan.baidu.com/s/1MEum0JQJzbcphlUMcHGgmg?pwd=imtf
+download_quark: https://pan.quark.cn/s/3b72513c8f37
 ---
 
 # No.20251226 Toy Story Andy Has New Toy Live Wallpaper

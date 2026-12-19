@@ -5,6 +5,8 @@ title: Angry Birds Traffic Light Takeover Live Wallpaper
 description: No.20251224 愤怒的小鸟红黄绿三小只强占交通灯动态壁纸
 keyword: Angry Birds, Red Bird, Yellow Bird, Green Bird, Traffic Light, Game, Rovio
 tags : [Angry Birds]
+download_baidu: https://pan.baidu.com/s/1W0y64jcj-M64bD9zA8JMug?pwd=n4ns
+download_quark: https://pan.quark.cn/s/ab6d7c352559
 ---
 
 # No.20251224 Angry Birds Traffic Light Takeover Live Wallpaper

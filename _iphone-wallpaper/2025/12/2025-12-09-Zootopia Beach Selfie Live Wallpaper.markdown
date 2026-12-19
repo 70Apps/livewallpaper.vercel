@@ -5,6 +5,8 @@ title: Zootopia Beach Selfie Live Wallpaper
 description: No.20251209 动物方城市海滩自拍动态壁纸
 keyword: Zootopia, Beach, Selfie, Judy Hopps, Nick Wilde, Summer, Vacation, Sand
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1JceV6WNsK4RGfGUkmkYDQQ?pwd=3jfc
+download_quark: https://pan.quark.cn/s/8b4ff5a220e7
 ---
 
 # No.20251209 Zootopia Beach Selfie Live Wallpaper

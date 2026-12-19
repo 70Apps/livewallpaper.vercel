@@ -5,6 +5,8 @@ title: Demon Slayer Goodnight Live Wallpaper
 description: No.20251205 鬼灭之刃晚安计划动态壁纸
 keyword: Demon Slayer, Kimetsu no Yaiba, Tanjiro, Nezuko, Zenitsu, Inosuke, Goodnight, Q Version, Cute
 tags : [Demon Slayer]
+download_baidu: https://pan.baidu.com/s/1he_cq6Jlyax8A8rgoqZztQ?pwd=gafj
+download_quark: https://pan.quark.cn/s/1137054cc47
 ---
 
 # No.20251205 Demon Slayer Goodnight Live Wallpaper

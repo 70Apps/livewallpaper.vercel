@@ -5,6 +5,8 @@ title: Pokémon Gengar Appears Live Wallpaper
 description: No.20251217 宝可梦耿鬼出现动态壁纸
 keyword: Pokémon, Gengar, Ghost, Moonlight, Mystery, Smile, Appears, Spooky
 tags : [Pokémon]
+download_baidu: https://pan.baidu.com/s/1tW_hb8eaKCvwKwcActyJSQ?pwd=cbqf
+download_quark: https://pan.quark.cn/s/487889372c06
 ---
 
 # No.20251217 Pokémon Gengar Appears Live Wallpaper

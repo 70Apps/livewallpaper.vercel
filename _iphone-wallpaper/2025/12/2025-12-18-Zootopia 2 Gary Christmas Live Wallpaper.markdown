@@ -5,6 +5,8 @@ title: Zootopia 2 Gary Christmas Surprise Live Wallpaper
 description: No.20251218 疯狂动物城2盖瑞圣诞惊喜动态壁纸
 keyword: Zootopia 2, Gary, Christmas, Snake, Surprise, Holiday, Animated Movie
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1ltBPdPr09mVbXiBR3j9org?pwd=qyc3
+download_quark: https://pan.quark.cn/s/dad9b4683e36
 ---
 
 # No.20251218 Zootopia 2 Gary Christmas Surprise Live Wallpaper

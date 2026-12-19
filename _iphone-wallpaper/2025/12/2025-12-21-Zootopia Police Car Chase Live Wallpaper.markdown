@@ -5,6 +5,8 @@ title: Zootopia Police Car Chase Live Wallpaper
 description: No.20251221 疯狂动物城警车狂飙动态壁纸
 keyword: Zootopia, Police Car, Chase, Action, Judy Hopps, Nick Wilde, Adventure
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/149rIeJVqrh9j95asSbbmBg?pwd=awap
+download_quark: https://pan.quark.cn/s/6c815c82f136
 ---
 
 # No.20251221 Zootopia Police Car Chase Live Wallpaper

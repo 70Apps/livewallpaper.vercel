@@ -5,6 +5,8 @@ title: Zootopia Red Carpet Nick Live Wallpaper
 description: No.20251210 疯狂动物城红毯尼克动态壁纸
 keyword: Zootopia, Nick Wilde, Red Carpet, Tuxedo, Awards Show, Glamour, Hollywood
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1W_EEIF1Ewx4S7lSsJSMOGg?pwd=y2w4
+download_quark: https://pan.quark.cn/s/fb8c53f208e2
 ---
 
 # No.20251210 Zootopia Red Carpet Nick Live Wallpaper

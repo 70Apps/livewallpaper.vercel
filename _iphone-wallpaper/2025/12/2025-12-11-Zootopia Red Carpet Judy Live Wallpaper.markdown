@@ -5,6 +5,8 @@ title: Zootopia Red Carpet Judy Live Wallpaper
 description: No.20251211 动物方城市红毯朱迪动态壁纸
 keyword: Zootopia, Judy Hopps, Red Carpet, Dress, Twirl, Hollywood, Glamour, Elegance
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1Xr0yPHbeMBJFvWS3co-Tmw?pwd=uqad
+download_quark: https://pan.quark.cn/s/520838a6d493
 ---
 
 # No.20251211 Zootopia Red Carpet Judy Live Wallpaper

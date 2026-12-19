@@ -5,6 +5,8 @@ title: SpongeBob Traffic Light Dance Party Live Wallpaper
 description: No.20251207 海绵宝宝红绿灯舞会动态壁纸
 keyword: SpongeBob SquarePants, SpongeBob, Patrick Star, Squidward, Dance, Traffic Light, Party, Cartoon
 tags : [SpongeBob SquarePants]
+download_baidu: https://pan.baidu.com/s/1rHk6cxLwsd1-PckgdaqqVQ?pwd=huhs
+download_quark: https://pan.quark.cn/s/c77eb92a5c86
 ---
 
 # No.20251207 SpongeBob Traffic Light Dance Party Live Wallpaper

@@ -5,6 +5,8 @@ title: Gotham Destroyer Joker Live Wallpaper
 description: No.20251229 哥谭破坏者小丑动态壁纸
 keyword: DC, Joker, Batman, Gotham, Rain, Alley, Antihero, Villain, Chaos
 tags : [DC]
+download_baidu: https://pan.baidu.com/s/1zPLIaBZgDTnGYSBRCU_OkA?pwd=97p8
+download_quark: https://pan.quark.cn/s/f8d5d4b64fb7
 ---
 
 # No.20251229 Gotham Destroyer Joker Live Wallpaper

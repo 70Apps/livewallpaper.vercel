@@ -5,6 +5,8 @@ title: Zootopia Heart Selfie Live Wallpaper
 description: No.20251212 动物方城市心形自拍动态壁纸
 keyword: Zootopia, Judy Hopps, Nick Wilde, Heart, Selfie, Love, City, Cute
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1HIr6jxriDV7hfmFurbCjDw?pwd=z7si
+download_quark: https://pan.quark.cn/s/d40b52f635b8
 ---
 
 # No.20251212 Zootopia Heart Selfie Live Wallpaper

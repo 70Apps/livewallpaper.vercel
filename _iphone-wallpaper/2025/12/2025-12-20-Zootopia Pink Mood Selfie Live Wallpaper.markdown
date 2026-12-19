@@ -5,6 +5,8 @@ title: Zootopia Pink Fashion Selfie Live Wallpaper
 description: No.20251220 疯狂动物城粉红时尚眼镜自拍动态壁纸
 keyword: Zootopia, Nick Wilde, Judy Hopps, Selfie, Pink, Fashion, Glasses, Romance
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1ckRo1GW2AYnazFT92Q_mXA?pwd=31d5
+download_quark: https://pan.quark.cn/s/fadb0ad565ad
 ---
 
 # No.20251220 Zootopia Pink Fashion Selfie Live Wallpaper

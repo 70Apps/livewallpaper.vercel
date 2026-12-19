@@ -5,6 +5,8 @@ title: Toy Story Buzz Lightyear Pool Relaxation Live Wallpaper
 description: No.20251225 玩具总动员巴斯光年泳池休憩动态壁纸
 keyword: Toy Story, Buzz Lightyear, Pool, Relax, Surfboard, Summer, Disney Pixar
 tags : [Toy Story]
+download_baidu: https://pan.baidu.com/s/1VAPlit8V7IsdUwy5zjFdFw?pwd=j3dj
+download_quark: https://pan.quark.cn/s/53453f29391b
 ---
 
 # No.20251225 Toy Story Buzz Lightyear Pool Relaxation Live Wallpaper

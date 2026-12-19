@@ -5,6 +5,8 @@ title: Zootopia Red Carpet Duo Live Wallpaper
 description: No.20251214 动物方城市红毯二人组动态壁纸
 keyword: Zootopia, Judy Hopps, Nick Wilde, Red Carpet, Duo, Hollywood, Glamour, Elegance
 tags : [Zootopia]
+download_baidu: https://pan.baidu.com/s/1u6FcKj8IwNrWEqUEASOgew?pwd=rc4w
+download_quark: https://pan.quark.cn/s/03fff3dba312
 ---
 
 # No.20251214 Zootopia Red Carpet Duo Live Wallpaper
